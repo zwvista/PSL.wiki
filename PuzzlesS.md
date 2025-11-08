@@ -11,5 +11,12 @@
 | Snake| |  1| 16 | 275 |A few | |
 | SnakeIslands| Snake Islands |  3| 3 | 300 | None | |
 | SnakeMaze| Snake Maze |  2| 7 | 200 | A few | |
-| Snake| |  1| 16 | 275 |A few | |
-| Snake| |  1| 16 | 275 |A few | |
+| Snakeomino| Snake-omino|  2| 4 | 200 |A few | |
+| Square100| |  1| 10 | 40 |All | |
+| Stacks| |  2| 7 | 200 |All| |
+| Steps| |  2| 6 | 200 |All | |
+| StraightAndBendLands| Straight and Bend Lands |  4| 3 | 400 |A few | |
+| StraightAndTurn| Straight and Turn |  2| 7 | 200 |All | |
+| Sukrokuro| |  2| 4 | 200 |A few | |
+| Sumscrapers| |  1| 6 | 20 |All | |
+| SuspendedGravity| Suspended Gravity|  3| 1 | 300 |A few | |
