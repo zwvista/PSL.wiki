@@ -4,8 +4,8 @@
 | FenceItUp| Fence It Up | 1 | 7|12| All |  |
 | FenceSentinels| Fence Sentinels | 1 | 12| 84| All | Inefficient |
 | FencingSheep| Fencing Sheep | 2 | 5|200| Almost |  |
-| Fields|  | 2 | 1|200| Some | Inefficient  |
-| Fillomino|  | 1 | 3|145 | Some |  |
+| Fields|  | 2 | 1|200| Many | Inefficient  |
+| Fillomino|  | 1 | 3|145 | Many |  |
 | FingerPointing| Finger Pointing | 3 | 5|300| A few |  |
 | FloorPlan| Floor Plan | 3 | 1|300| A few |  |
 | FlowerBeds| Flower Beds | 2 | 2|200| A few |  |
