@@ -5,5 +5,5 @@
 | OnlyBends| Only Bends | 4 | 1|400| A few |  |
 | OnlyStraights|Only Straights | 4 | 4|400| A few |  |
 | Orchards| | 1 | 11|88| All |  |
-| OverUnder| Over Under | 1 | 15|200| A few |  |
+| OverUnder| Over Under | 1 | 15|200| A few | Too Much Memory |
 
