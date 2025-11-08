@@ -1,4 +1,4 @@
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Issues |
+| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Magnets |  | 1 | 2|119| Some |  |
 | MaketheDifference| Make the Difference | 3 | 4|300| A few|  |
