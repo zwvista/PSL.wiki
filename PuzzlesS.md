@@ -11,3 +11,5 @@
 | Snake| |  1| 16 | 275 |A few | |
 | SnakeIslands| Snake Islands |  3| 3 | 300 | None | |
 | SnakeMaze| Snake Maze |  2| 7 | 200 | A few | |
+| Snake| |  1| 16 | 275 |A few | |
+| Snake| |  1| 16 | 275 |A few | |
