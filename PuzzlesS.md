@@ -11,7 +11,7 @@
 | Snake| |  1| 16 | 275 |A few | |
 | SnakeIslands| Snake Islands |  3| 3 | 300 | None | |
 | SnakeMaze| Snake Maze |  2| 7 | 200 | Some | Incorrect |
-| Snakeomino| Snake-omino|  2| 4 | 200 |A few | |
+| Snakeomino| Snake-omino|  2| 4 | 200 | Some | Incorrect |
 | Square100| |  1| 10 | 40 |All | |
 | Stacks| |  2| 7 | 200 |All| |
 | Steps| |  2| 6 | 200 |All | |
