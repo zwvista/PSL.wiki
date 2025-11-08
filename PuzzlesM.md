@@ -1,7 +1,7 @@
 | Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Magnets |  | 1 | 2|119| Some |  |
-| MaketheDifference| Make the Difference | 3 | 4|300| A few|  |
+| MakeTheDifference| Make the Difference | 3 | 4|300| All |  |
 | Masyu|  | 1 | 3|170| All |  |
 | Mathrax|  | 1 | 6|20| All |  |
 | MineShips| Mine Ships | 1 | 8 |230| Some |  |
