@@ -5,7 +5,7 @@
 | ShopAndGas| Shop & Gas |  1| 10 |36|All | |
 | Skyscrapers| |  1| 1 |30 |All | |
 | SlantedMaze|Slanted Maze |  1| 6 |9 |All | |
-| SlitherCorner | |  4| 2 | 400 |A few | |
+| SlitherCorner | |  4| 2 | 400 | Some | |
 | SlitherLink| |  1| 3 | 68 |All | |
 | Snail | |  1| 14 | 100 |All | |
 | Snake| |  1| 16 | 275 |A few | |
