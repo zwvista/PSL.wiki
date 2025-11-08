@@ -14,6 +14,6 @@
 | PlugItIn| Plug it in | 2 | 6|200 | All |  |
 | Pointing| | 3 | 2|300 | All |  |
 | PondCamping| Pond camping | 3 | 5|300 | A few |  |
-| PouringWater| Pouring Water | 2 | 3|200 | Some |  |
+| PouringWater| Pouring Water | 2 | 3|200 | Many |  |
 | PowerGrid| Power Grid | 1 | 14|220 | All |  |
 | ProductSentinels| Product Sentinels | 1 | 11|19 | All |  |
