@@ -1,7 +1,7 @@
 | Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Neighbours|  | 1 | 8|123| Some |  |
-| NewCarpenterSquare| New Carpenter Square | 3 | 3|300| A few|  |
+| NewCarpenterSquare| New Carpenter Square | 3 | 3|300| All |  |
 | Nooks|  | 1 | 17|200| Some |  |
 | NorthPoleFishing| North Pole Fishing | 1 | 14|200| All |  |
 | NoughtsAndCrosses| Noughts & Crosses | 1 | 16|300| All |  |
