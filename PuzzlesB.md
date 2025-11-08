@@ -12,4 +12,3 @@
 | Bridges| | 1 | 7|38| All  |   |
 | BusySeas| Busy Seas | 1 | 14 |160| All  |   |
 | BWTapa| B&W Tapa | 1 | 9 |61| A few  |   |
-| BalancedTapas| Balanced Tapas | 1 | 9 |33| A few  |   |
