@@ -5,13 +5,13 @@
 | ShopAndGas| Shop & Gas |  1| 10 |36|All | |
 | Skyscrapers| |  1| 1 |30 |All | |
 | SlantedMaze|Slanted Maze |  1| 6 |9 |All | |
-| SlitherCorner | |  4| 2 | 400 | Some | Incorrect |
+| SlitherCorner | |  4| 2 | 400 | Many | Incorrect |
 | SlitherLink| |  1| 3 | 68 |All | |
 | Snail | |  1| 14 | 100 |All | |
 | Snake| |  1| 16 | 275 |A few | |
 | SnakeIslands| Snake Islands |  3| 3 | 300 | None | |
-| SnakeMaze| Snake Maze |  2| 7 | 200 | Some | Incorrect |
-| Snakeomino| Snake-omino|  2| 4 | 200 | Some | Incorrect |
+| SnakeMaze| Snake Maze |  2| 7 | 200 | Many | Incorrect |
+| Snakeomino| Snake-omino|  2| 4 | 200 | Many | Incorrect |
 | Square100| |  1| 10 | 40 |All | |
 | Stacks| |  2| 7 | 200 |All| |
 | Steps| |  2| 6 | 200 |All | |
