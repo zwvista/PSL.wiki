@@ -1,7 +1,7 @@
 | Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Sentinels|  | 1 | 3|54| All |  |
-| SheepAndWolves| Sheep & Wolves |  1| 12|100|All | Time Inefficient |
+| SheepAndWolves| Sheep & Wolves |  1| 12|100|All | Timely Inefficient |
 | ShopAndGas| Shop & Gas |  1| 10 |36|All | |
 | Skyscrapers| |  1| 1 |30 |All | |
 | SlantedMaze|Slanted Maze |  1| 6 |9 |All | |
@@ -11,7 +11,7 @@
 | Snake| |  1| 16 | 275 |A few | |
 | SnakeIslands| Snake Islands |  3| 3 | 300 | None | |
 | SnakeMaze| Snake Maze |  2| 7 | 200 | All | |
-| Snakeomino| Snake-omino|  2| 4 | 200 | Many | Incorrect |
+| Snakeomino| Snake-omino|  2| 4 | 200 | All | |
 | Square100| Square 100|  1| 10 | 40 |All | |
 | Stacks| |  2| 7 | 200 |All| |
 | Steps| |  2| 6 | 200 |All | |
