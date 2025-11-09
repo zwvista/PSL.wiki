@@ -1,11 +1,11 @@
 | Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Tapa| | 1 | 9 |67 | All |  |
-| TapaIslands| Tapa Islands | 1 | 9 |39 | Some | Timely Inefficient |
+| TapaIslands| Tapa Islands | 1 | 9 |39 | Many | Timely Inefficient |
 | TapAlike| Tap-Alike | 1 | 10 |56 | All | Timely Inefficient  |
-| TapARow| Tap-A-Row | 1 | 10 |50 | Some | Timely Inefficient   |
+| TapARow| Tap-A-Row | 1 | 10 |50 | Many | Timely Inefficient   |
 | TapDifferently| Tap Differently | 1 | 10 |40 | All | Timely Inefficient |
-| Tatami| | 1 | 2 |200 | Some |  |
+| Tatami| | 1 | 2 |200 | Many |  |
 | Tatamino| | 1 | 13 |170 | A few |  |
 | TennerGrid| | 1 | 7 |24 | All |  |
 | Tents| | 1 | 1 |39 | All |  |
