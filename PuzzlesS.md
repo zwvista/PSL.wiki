@@ -12,7 +12,7 @@
 | SnakeIslands| Snake Islands |  3| 3 | 300 | None | |
 | SnakeMaze| Snake Maze |  2| 7 | 200 | Many | Incorrect |
 | Snakeomino| Snake-omino|  2| 4 | 200 | Many | Incorrect |
-| Square100| |  1| 10 | 40 |All | |
+| Square100| Square 100|  1| 10 | 40 |All | |
 | Stacks| |  2| 7 | 200 |All| |
 | Steps| |  2| 6 | 200 |All | |
 | StraightAndBendLands| Straight and Bend Lands |  4| 3 | 400 |A few | |
