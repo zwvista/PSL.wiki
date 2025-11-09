@@ -7,7 +7,7 @@
 | WallHints| Wall Hints| 2 | 4 |200 | All |  |
 | Walls| | 1 | 5 |111 | All |  |
 | WallSentinels| Wall Sentinels| 1 | 11 |19 | All |  |
-| WildlifePark| Wildlife Park| 2 | 1 |200 | A few |  |
+| WildlifePark| Wildlife Park| 2 | 1 |200 | Many | Incorrect |
 | WishSandwich| Wish Sandwich| 2 | 3 |200 | All |  |
 | Yalooniq| | 1 | 6 |11| All |  |
 | ZenGardens|Zen Gardens | 2 | 3 |200| All |  |
