@@ -9,3 +9,4 @@
 | WallSentinels| Wall Sentinels| 1 | 11 |19 | All |  |
 | WildlifePark| Wildlife Park| 2 | 1 |200 | A few |  |
 | WishSandwich| Wish Sandwich| 2 | 3 |200 | All |  |
+| Yalooniq| | 1 | 6 |11| All |  |
