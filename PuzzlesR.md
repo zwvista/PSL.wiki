@@ -2,7 +2,7 @@
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Rabbits| | 3 | 3 |300 | All |  |
 | RippleEffect| Ripple Effect | 1 | 5 |152 | A few |  |
-| RobotCrosswords| Robot Crosswords| 1 | 13 |200 | A few |  |
+| RobotCrosswords| Robot Crosswords| 1 | 13 |200 | All |  |
 | RobotFences| Robot Fences| 1 | 13 |150 | A few |  |
 | Rome| | 2 | 2 |200 | A few |  |
 | Rooms| | 1 | 5 |8 | All |  |
