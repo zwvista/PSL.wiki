@@ -2,7 +2,7 @@
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Caffelatte |  | 2 | 7|200| All |  |
 | Calcudoku|  | 1 | 4| 9| All |  |
-| CarpentersSquare|Carpenter's Square  | 1 |16|220| Some | Timely Inefficient  |
+| CarpentersSquare|Carpenter's Square  | 1 |16|220| Many | Timely Inefficient  |
 | CarpentersWall| Carpenter's Wall | 1 | 12|23| All |  |
 | CastleBailey| Castle Bailey  | 1 | 13|200| All | Timely Inefficient    |
 | CastlePatrol| Castle Patrol | 2 | 4|200| A few |  |
