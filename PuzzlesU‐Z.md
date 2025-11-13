@@ -1,7 +1,7 @@
 | Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Underground| | 3 | 2 |300 | All |  |
-| UnreliableHints| Unreliable hints| 2 | 5 |200 | A few |  |
+| UnreliableHints| Unreliable hints| 2 | 5 |200 | All |  |
 | Unseen| | 3 | 4 |300 | Many | Incorrect |
 | Venice| | 3 | 2 |300 | All |  |
 | WallHints| Wall Hints| 2 | 4 |200 | All |  |
