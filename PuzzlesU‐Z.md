@@ -2,7 +2,7 @@
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Underground| | 3 | 2 |300 | All |  |
 | UnreliableHints| Unreliable hints| 2 | 5 |200 | All |  |
-| Unseen| | 3 | 4 |300 | Many | Incorrect |
+| Unseen| | 3 | 4 |300 | Many | Inefficient |
 | Venice| | 3 | 2 |300 | All |  |
 | WallHints| Wall Hints| 2 | 4 |200 | All |  |
 | Walls| | 1 | 5 |111 | All |  |
