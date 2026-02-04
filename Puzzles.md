@@ -1,4 +1,4 @@
-| Name | Title | Game Set | Puzzle Set | Total Levels | Solved Levels | Algorithm | Automator | iOS/Android |
+| Name | Title | Game Set | Puzzle Set | Total Levels | Solved Levels | Algorithm | Automator | iOS / Android |
 |------|-------|----------|------------|--------------|---------------|-----------|-----------|-------------|
 | Abc | | 1 | 1 | 57 | All | | | |
 | AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | A few | | | |
