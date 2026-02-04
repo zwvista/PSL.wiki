@@ -12,7 +12,7 @@
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ |
 | BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | |
 | BootyIsland | Booty Island | 1 | 13 | 24 | All | | | ⭕️ |
-| BotanicalPark | Botanical Park | 1 | 12 | 24 | All | | ⭕️ | |
+| BotanicalPark | Botanical Park | 1 | 12 | 24 | All | | ⭕️ | ⭕️ |
 | BoxItAgain | Box It Again | 1 | 15 | 200 | All | | ⭕️ | ⭕️ |
 | BoxItAround | Box It Around | 1 | 8 | 15 | All | | | ⭕️ |
 | BoxItUp | Box It Up | 1 | 5 | 15 | All | | | ⭕️ |
@@ -122,7 +122,7 @@
 | OnlyStraights | Only Straights | 4 | 4 | 400 | A few | | | |
 | Orchards | | 1 | 11 | 88 | All | | ⭕️ | ⭕️ |
 | OverUnder | Over Under | 1 | 15 | 200 | A few | ✗ | ⭕️ | ⭕️ |
-| Pata | | 1 | 9 | 36 | A few | | ⭕️ | |
+| Pata | | 1 | 9 | 36 | A few | | | ⭕️ |
 | PaintTheNurikabe | Paint The Nurikabe | 1 | 16 | 220 | A few | | ⭕️ | |
 | Pairakabe | | 1 | 12 | 101 | All | | ⭕️ | ⭕️ |
 | ParkingLot | Parking Lot | 1 | 11 | 68 | All | | ⭕️ | |
