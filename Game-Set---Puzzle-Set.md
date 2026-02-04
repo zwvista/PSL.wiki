@@ -1,18 +1,18 @@
 | Game Set | Puzzle Set | Name | Title |
 |----------|------------|------|-------|
-| 1 | 1 | Abc |  |
-| 1 | 1 | BattleShips | Battle Ships |
-| 1 | 1 | Nurikabe |  |
 | 1 | 1 | Parks |  |
 | 1 | 1 | Skyscrapers |  |
 | 1 | 1 | Tents |  |
-| 1 | 2 | Branches |  |
-| 1 | 2 | Futoshiki |  |
+| 1 | 1 | Abc |  |
+| 1 | 1 | Nurikabe |  |
+| 1 | 1 | BattleShips | Battle Ships |
 | 1 | 2 | Hitori |  |
-| 1 | 2 | HiddenStars | Hidden Stars |
 | 1 | 2 | LightenUp | Lighten Up |
 | 1 | 2 | Magnets |  |
+| 1 | 2 | HiddenStars | Hidden Stars |
+| 1 | 2 | Branches |  |
 | 1 | 2 | Tatami |  |
+| 1 | 2 | Futoshiki |  |
 | 1 | 3 | Fillomino |  |
 | 1 | 3 | HiddenPath | Hidden Path |
 | 1 | 3 | Masyu |  |
