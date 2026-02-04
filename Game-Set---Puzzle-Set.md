@@ -81,8 +81,8 @@
 | 1 | 12 | Pairakabe |  |
 | 1 | 13 | BootyIsland | Booty Island |
 | 1 | 13 | Tatamino |  |
-| 1 | 13 | LightBattleships | Light Battle Ships |
-| 1 | 13 | DigitalBattleships | Digital Battle Ships |
+| 1 | 13 | LightBattleShips | Light Battle Ships |
+| 1 | 13 | DigitalBattleShips | Digital Battle Ships |
 | 1 | 13 | CastleBailey | Castle Bailey |
 | 1 | 13 | RobotCrosswords | Robot Crosswords |
 | 1 | 13 | RobotFences | Robot Fences |
