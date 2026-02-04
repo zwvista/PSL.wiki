@@ -7,6 +7,9 @@
 | Archipelago| | 1 | 8|40 | All |  |
 | Arrows| | 1 | 6| 12 | All |  |
 | AssemblyInstructions| Assembly Instructions | 4 | 4|400 | A few |  |
+
+| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| ---- | ---- | ---- |---- |---- |---- |---- |
 | BalancedTapas| Balanced Tapas | 1 | 10 |61| A few  |   |
 | Banquet| | 3 | 2 |300 | A few  |   |
 | BattleShips| Battle Ships | 1 | 1 |128| All  |   |
@@ -19,6 +22,9 @@
 | Bridges| | 1 | 7|38| All  |   |
 | BusySeas| Busy Seas | 1 | 14 |160| All  |   |
 | BWTapa| B&W Tapa | 1 | 9 |61| A few  |   |
+
+| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| ---- | ---- | ---- |---- |---- |---- |---- |
 | Caffelatte |  | 2 | 7|200| All |  |
 | Calcudoku|  | 1 | 4| 9| All |  |
 | CarpentersSquare|Carpenter's Square  | 1 |16|220| Many | Timely Inefficient  |
