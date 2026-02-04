@@ -37,7 +37,7 @@
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | A few | | ⭕️ | ⭕️ |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | A few | | ⭕️ | |
 | DesertDunes | Desert Dunes | 1 | 17 | 200 | All | ✗ | ⭕️ | ⭕️ |
-| DigitalBattleships | Digital Battle Ships | 1 | 13 | 120 | All | ✗ | ❌ | |
+| DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | ✗ | ❌ | |
 | DigitalPath | Digital Path | 2 | 2 | 200 | All | | ⭕️ | ⭕️ |
 | DigitWorms | Digit Worms | 4 | 1 | 400 | A few | | ⭕️ | ⭕️ |
 | DirectionalPlanks | Directional Planks | 3 | 5 | 170 | All | | ⭕️ | ⭕️ |
@@ -85,7 +85,7 @@
 | Landscaper | | 1 | 4 | 72 | All | | ⭕️ | ⭕️ |
 | Landscapes | | 1 | 16 | 300 | A few | | | |
 | LiarLiar | Liar Liar | 2 | 2 | 200 | All | | ⭕️ | ⭕️ |
-| LightBattleships | Light Battle Ships | 1 | 13 | 185 | A few | | | |
+| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | A few | | | |
 | LightenUp | Lighten Up | 1 | 2 | 81 | All | | ⭕️ | ⭕️ |
 | Lighthouses | | 1 | 9 | 36 | All | | ❌ | ⭕️ |
 | LineSweeper | | 1 | 4 | 47 | All | | ⭕️ | ⭕️ |
