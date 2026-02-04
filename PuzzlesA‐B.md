@@ -35,3 +35,13 @@
 | CrosstownTraffic|Crosstown Traffic  | 2 | 3|200| A few |  |
 | CulturedBranches| Cultured Branches | 3 | 3|300| A few |  |
 | CultureTrip | Culture Trip  | 2 | 1|200| A few |  |
+
+| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| ---- | ---- | ---- |---- |---- |---- |---- |
+| DesertDunes|Desert Dunes  | 1 | 17|200| All | Inefficient |
+| DigitalBattleships| Digital Battle Ships | 1 | 13|120| All | Inefficient |
+| DigitalPath| Digital Path | 2 | 2|200| All | |
+| DigitWorms| Digit Worms | 4 | 1|400| A few | |
+| DirectionalPlanks| Directional Planks | 3 | 5|170| All | |
+| DisconnectFour| Disconnect Four | 1 | 11| 157| All | |
+| Domino|  | 1 | 5| 7| All | |
