@@ -12,6 +12,7 @@
 | 1 | 2 | HiddenStars |
 | 1 | 2 | LightenUp |
 | 1 | 2 | Magnets |
+| 1 | 2 | Tatami |
 | 1 | 3 | Fillomino |
 | 1 | 3 | HiddenPath |
 | 1 | 3 | Masyu |
@@ -71,7 +72,6 @@
 | 1 | 11 | ProductSentinels |
 | 1 | 11 | TierraDelFuego |
 | 1 | 11 | WallSentinels |
-| 1 | 12 | BootyIsland |
 | 1 | 12 | BotanicalPark |
 | 1 | 12 | CarpentersWall |
 | 1 | 12 | FenceLits |
@@ -118,13 +118,13 @@
 | 2 | 1 | Planets |
 | 2 | 1 | TraceNumbers |
 | 2 | 1 | WildlifePark |
+| 2 | 2 | DigitalPath |
 | 2 | 2 | Farmer |
 | 2 | 2 | FlowerBeds |
 | 2 | 2 | HeliumAndIron |
 | 2 | 2 | LiarLiar |
 | 2 | 2 | Rome |
 | 2 | 2 | ZenSolitaire |
-| 2 | 2 | DigitalPath |
 | 2 | 3 | CrosstownTraffic |
 | 2 | 3 | PouringWater |
 | 2 | 3 | RunInALoop |
@@ -209,7 +209,7 @@
 | Game Set | Puzzle Set | Count | Check |
 |----------|------------|-------|-------|
 | 1 | 1 | 6 | ❌ |
-| 1 | 2 | 6 | ❌ |
+| 1 | 2 | 7 | ✓ |
 | 1 | 3 | 6 | ❌ |
 | 1 | 4 | 6 | ❌ |
 | 1 | 5 | 6 | ❌ |
@@ -217,12 +217,12 @@
 | 1 | 7 | 6 | ❌ |
 | 1 | 8 | 6 | ❌ |
 | 1 | 9 | 6 | ❌ |
-| 1 | 10 | 7 | ✓ |
+| 1 | 10 | 6 | ❌ |
 | 1 | 11 | 7 | ✓ |
-| 1 | 12 | 8 | ❌ |
+| 1 | 12 | 7 | ✓ |
 | 1 | 13 | 7 | ✓ |
 | 1 | 14 | 7 | ✓ |
-| 1 | 15 | 6 | ❌ |
+| 1 | 15 | 7 | ✓ |
 | 1 | 16 | 7 | ✓ |
 | 1 | 17 | 4 | ❌ |
 | 2 | 1 | 7 | ✓ |
