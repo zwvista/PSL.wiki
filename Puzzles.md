@@ -1,4 +1,4 @@
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Abc|  | 1 | 1|57| All |  |
 | AbstractMirrorPainting|Abstract Mirror Painting  | 4 | 4|400| A few |  |
@@ -8,7 +8,7 @@
 | Arrows| | 1 | 6| 12 | All |  |
 | AssemblyInstructions| Assembly Instructions | 4 | 4|400 | A few |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | BalancedTapas| Balanced Tapas | 1 | 10 |61| A few  |   |
 | Banquet| | 3 | 2 |300 | A few  |   |
@@ -23,7 +23,7 @@
 | BusySeas| Busy Seas | 1 | 14 |160| All  |   |
 | BWTapa| B&W Tapa | 1 | 9 |61| A few  |   |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Caffelatte |  | 2 | 7|200| All |  |
 | Calcudoku|  | 1 | 4| 9| All |  |
@@ -42,7 +42,7 @@
 | CulturedBranches| Cultured Branches | 3 | 3|300| A few |  |
 | CultureTrip | Culture Trip  | 2 | 1|200| A few |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | DesertDunes|Desert Dunes  | 1 | 17|200| All | Inefficient |
 | DigitalBattleships| Digital Battle Ships | 1 | 13|120| All | Inefficient |
@@ -52,7 +52,7 @@
 | DisconnectFour| Disconnect Four | 1 | 11| 157| All | |
 | Domino|  | 1 | 5| 7| All | |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Farmer|  | 2 | 2|200| A few |  |
 | FenceItUp| Fence It Up | 1 | 7|12| All |  |
@@ -71,7 +71,7 @@
 | FussyWaiter| Fussy Waiter | 1 | 15|141| A few |  |
 | Futoshiki|  | 1 | 2|190| All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Galaxies|  | 1 | 4|24| All |  |
 | Gardener|  | 1 | 7|35| Almost |  |
@@ -79,7 +79,7 @@
 | Gems|  | 2 | 1|200| All |  |
 | Guesstris|  | 3 | 3|300| All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | HeliumAndIron| Helium And Iron  | 2 | 2|200| All |  |
 | HiddenClouds|Hidden Clouds| 2 | 7|200| Many |  |
@@ -89,25 +89,25 @@
 | Hitori| | 1 | 2|73| Almost | Inefficient |
 | HolidayIsland|Holiday Island | 1 | 11|74| All |Inefficient   |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | InbetweenNurikabe| Inbetween Nurikabe  | 3 | 4|300| A few |  |
 | InbetweenSumscrapers| Inbetween Sumscrapers  | 2 | 6|200| Many | Inefficient |
 | InsaneTatamis| Insane Tatamis  | 2 | 5|200| All |  |
 | IslandConnections| Island Connections | 2 | 5|200| All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | JoinMe| Join Me! | 4 | 2|400| A few |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Kakurasu|  | 1 | 8|27| All |  |
 | Kakuro|  | 1 | 4|131| A few |  |
 | Knightoku|  | 1 | 8|45| A few |  |
 | Kropki|  | 1 | 6|22| A few |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | LakesAndMeadows| Lakes and Meadows  | 2 | 5|200| All |  |
 | Landscaper|  | 1 | 4|72| All |  |
@@ -121,7 +121,7 @@
 | LoopAndBlocks| Loop and Blocks | 2 | 7|200| A few |  |
 | Loopy|  | 1 | 5|9| All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Magnets |  | 1 | 2|119| Many |  |
 | MakeTheDifference| Make the Difference | 3 | 4|300| All |  |
@@ -138,7 +138,7 @@
 | MoreOrLess|More Or Less | 1 | 7 |23| A few |  |
 | Mosaik| | 1 | 4 |8| All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Neighbours|  | 1 | 8|123| Many |  |
 | NewCarpenterSquare| New Carpenter Square | 3 | 3|300| All |  |
@@ -151,7 +151,7 @@
 | NumberPath| Number Path | 1 | 15|260| All |  |
 | Nurikabe|  | 1 | 1|47| All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | OddsAreEven| Odds Are Even | 1 | 7|56| A few |  |
 | OneUpOrDown| One Up or Down | 3 | 1|300| A few |  |
@@ -160,7 +160,7 @@
 | Orchards| | 1 | 11|88| All |  |
 | OverUnder| Over Under | 1 | 15|200| A few | Space Inefficient |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | PaintTheNurikabe| Paint The Nurikabe | 1 | 16|220 | A few |  |
 | Pairakabe| | 1 | 12|101 | All |  |
@@ -180,7 +180,7 @@
 | PowerGrid| Power Grid | 1 | 14|220 | All |  |
 | ProductSentinels| Product Sentinels | 1 | 11|19 | All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Rabbits| | 3 | 3 |300 | All |  |
 | RippleEffect| Ripple Effect | 1 | 5 |152 | A few | Space Inefficient |
@@ -190,7 +190,7 @@
 | Rooms| | 1 | 5 |8 | All |  |
 | RunInALoop| Run in a Loop| 2 | 3 |200 | All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Sentinels|  | 1 | 3|54| All |  |
 | SheepAndWolves| Sheep & Wolves |  1| 12|100|All | Timely Inefficient |
@@ -213,7 +213,7 @@
 | Sumscrapers| |  1| 6 | 20 |All | |
 | SuspendedGravity| Suspended Gravity|  3| 1 | 300 |A few | |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Tapa| | 1 | 9 |67 | All |  |
 | TapaIslands| Tapa Islands | 1 | 9 |39 | Many | Timely Inefficient |
@@ -238,17 +238,17 @@
 | TurnMeUp| Turn me up | 3 | 2 |300 | A few | Timely Inefficient |
 | TurnTwice| Turn Twice| 1 | 15 |200 | All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Underground| | 3 | 2 |300 | All |  |
 | UnreliableHints| Unreliable hints| 2 | 5 |200 | All |  |
 | Unseen| | 3 | 4 |300 | All | Inefficient |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Venice| | 3 | 2 |300 | All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | WallHints| Wall Hints| 2 | 4 |200 | All |  |
 | Walls| | 1 | 5 |111 | All |  |
@@ -256,12 +256,12 @@
 | WildlifePark| Wildlife Park| 2 | 1 |200 | All | |
 | WishSandwich| Wish Sandwich| 2 | 3 |200 | All |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | Yalooniq| | 1 | 6 |11| All |  |
 | YouTurnMeOn| You Turn me on| 4 | 3 |400| A few |  |
 
-| Name | Title | Game Set | Puzzle Set  | Number of Levels | Levels Solved | Algorithm |
+| Name | Title | Game Set | Puzzle Set  | Total Levels | Solved Levels | Algorithm |
 | ---- | ---- | ---- |---- |---- |---- |---- |
 | ZenGardens|Zen Gardens | 2 | 3 |200| All |  |
 | ZenLandscaper|Zen Landscaper| 1 | 15 |100| All |  |
