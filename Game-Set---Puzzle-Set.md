@@ -193,6 +193,7 @@
 | 4 | 1 | DigitWorms | Digit Worms |
 | 4 | 2 | MondrianLoop | Mondrian Loop |
 | 4 | 2 | TrafficWarden | Traffic Warden |
+| 4 | 2 | FunnyNumbers | Funny Numbers |
 | 4 | 2 | JoinMe | Join Me! |
 | 4 | 2 | SlitherCorner |  |
 | 4 | 3 | StraightAndBendLands | Straight and Bend Lands |
@@ -238,6 +239,6 @@
 | 3 | 4 | 7 | 5 | ❌ | 2 |
 | 3 | 5 | 7 | 5 | ❌ | 2 |
 | 4 | 1 | 7 | 4 | ❌ | 3 |
-| 4 | 2 | 7 | 4 | ❌ | 3 |
+| 4 | 2 | 7 | 5 | ❌ | 2 |
 | 4 | 3 | 7 | 6 | ❌ | 1 |
 | 4 | 4 | 7 | 3 | ❌ | 4 |
