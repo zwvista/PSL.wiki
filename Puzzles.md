@@ -134,7 +134,7 @@
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
 | Planets | | 2 | 1 | 200 | A few | | | |
 | Planks | | 1 | 16 | 250 | All | | ⭕️ | ⭕️ |
-| PleaseComeBack | Please come back | 4 | 1 | 400 | All | ⭕️ | ⭕️ |
+| PleaseComeBack | Please come back | 4 | 1 | 400 | All | | ⭕️ | ⭕️ |
 | PlugItIn | Plug it in | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
 | Pointing | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ |
 | PondCamping | Pond camping | 3 | 5 | 300 | A few | | ⭕️ | ⭕️ |
