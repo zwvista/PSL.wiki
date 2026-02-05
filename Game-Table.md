@@ -127,8 +127,8 @@
 | 2 | 2 | LiarLiar | Liar Liar |
 | 2 | 3 | PouringWater | Pouring Water |
 | 2 | 3 | WishSandwich | Wish Sandwich |
-| 2 | 3 | CrosstownTraffic | Crosstown Traffic |
 | 2 | 3 | PondsAndFlowerbeds | Ponds and Flowerbeds |
+| 2 | 3 | CrosstownTraffic | Crosstown Traffic |
 | 2 | 3 | ZenGardens | Zen Gardens |
 | 2 | 3 | TopArrow | Top Arrow |
 | 2 | 3 | RunInALoop | Run in a Loop |
@@ -143,8 +143,8 @@
 | 2 | 5 | FencingSheep | Fencing Sheep |
 | 2 | 5 | Pipemania |  |
 | 2 | 5 | LakesAndMeadows | Lakes and Meadows |
-| 2 | 5 | InsaneTatamis | Insane Tatamis |
 | 2 | 5 | IslandConnections | Island Connections |
+| 2 | 5 | InsaneTatamis | Insane Tatamis |
 | 2 | 5 | UnreliableHints | Unreliable hints |
 | 2 | 6 | PlugItIn | Plug it in |
 | 2 | 6 | Chocolate |  |
@@ -212,13 +212,13 @@
 | 1 | 1 | 7 | 6 | ❌ | Hedgehog |
 | 1 | 2 | 7 | 7 | ✓ | 0 |
 | 1 | 3 | 7 | 6 | ❌ | Black Box |
-| 1 | 4 | 7 | 6 | ❌ | 1 |
-| 1 | 5 | 7 | 6 | ❌ | 1 |
-| 1 | 6 | 7 | 6 | ❌ | 1 |
-| 1 | 7 | 7 | 6 | ❌ | 1 |
-| 1 | 8 | 7 | 6 | ❌ | 1 |
-| 1 | 9 | 7 | 6 | ❌ | 1 |
-| 1 | 10 | 7 | 6 | ❌ | 1 |
+| 1 | 4 | 7 | 7 | ✓ | 0 |
+| 1 | 5 | 7 | 7 | ✓ | 0 |
+| 1 | 6 | 7 | 7 | ✓ | 0 |
+| 1 | 7 | 7 | 6 | ❌ | Odds Are Even |
+| 1 | 8 | 7 | 6 | ❌ | Proof Of Quilt |
+| 1 | 9 | 7 | 6 | ❌ | Skydoku |
+| 1 | 10 | 7 | 7 | ✓ | 0 |
 | 1 | 11 | 7 | 7 | ✓ | 0 |
 | 1 | 12 | 7 | 7 | ✓ | 0 |
 | 1 | 13 | 7 | 7 | ✓ | 0 |
@@ -231,15 +231,15 @@
 | 2 | 3 | 7 | 7 | ✓ | 0 |
 | 2 | 4 | 7 | 7 | ✓ | 0 |
 | 2 | 5 | 7 | 7 | ✓ | 0 |
-| 2 | 6 | 7 | 6 | ❌ | 1 |
+| 2 | 6 | 7 | 6 | ❌ | Hedge Maze |
 | 2 | 7 | 7 | 7 | ✓ | 0 |
 | 2 | 8 | 1 | 1 | ✓ | 0 |
-| 3 | 1 | 7 | 6 | ❌ | 1 |
+| 3 | 1 | 7 | 6 | ❌ | Scissors |
 | 3 | 2 | 7 | 7 | ✓ | 0 |
-| 3 | 3 | 7 | 5 | ❌ | 2 |
-| 3 | 4 | 7 | 5 | ❌ | 2 |
+| 3 | 3 | 7 | 5 | ❌ | Gas NetWorks, Light Years |
+| 3 | 4 | 7 | 5 | ❌ | Guess the Labyrinth, Hexotris |
 | 3 | 5 | 5 | 5 | ✓ | 0 |
-| 4 | 1 | 7 | 4 | ❌ | 3 |
-| 4 | 2 | 7 | 5 | ❌ | 2 |
-| 4 | 3 | 7 | 6 | ❌ | 1 |
-| 4 | 4 | 4 | 3 | ❌ | 1 |
+| 4 | 1 | 7 | 4 | ❌ | Alien Mirror Painting, Fruit Market, SlitherArrowLink |
+| 4 | 2 | 7 | 5 | ❌ | Fold-a-Cube, Black and White Chocolate |
+| 4 | 3 | 7 | 6 | ❌ | The Grey Labyrinth |
+| 4 | 4 | 4 | 3 | ❌ | Mondrian Domino |
