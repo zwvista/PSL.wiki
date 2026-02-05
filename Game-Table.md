@@ -128,6 +128,7 @@
 | 2 | 3 | PouringWater | Pouring Water |
 | 2 | 3 | WishSandwich | Wish Sandwich |
 | 2 | 3 | CrosstownTraffic | Crosstown Traffic |
+| 2 | 3 | PondsAndFlowerbeds | Ponds and Flowerbeds |
 | 2 | 3 | ZenGardens | Zen Gardens |
 | 2 | 3 | TopArrow | Top Arrow |
 | 2 | 3 | RunInALoop | Run in a Loop |
@@ -227,7 +228,7 @@
 | 1 | 17 | 4 | 4 | ✓ | 0 |
 | 2 | 1 | 7 | 7 | ✓ | 0 |
 | 2 | 2 | 7 | 7 | ✓ | 0 |
-| 2 | 3 | 7 | 6 | ❌ | 1 |
+| 2 | 3 | 7 | 7 | ✓ | 0 |
 | 2 | 4 | 7 | 7 | ✓ | 0 |
 | 2 | 5 | 7 | 7 | ✓ | 0 |
 | 2 | 6 | 7 | 6 | ❌ | 1 |
