@@ -6,6 +6,7 @@
 | 1 | 1 | Abc |  |
 | 1 | 1 | Nurikabe |  |
 | 1 | 1 | BattleShips | Battle Ships |
+| 1 | 1 | Hedgehog |  |
 | 1 | 2 | Hitori |  |
 | 1 | 2 | LightenUp | Lighten Up |
 | 1 | 2 | Magnets |  |
@@ -209,7 +210,7 @@
 
 | Game Set | Puzzle Set | Expected | Count | Check | Missing |
 |----------|------------|----------|-------|-------|---------|
-| 1 | 1 | 7 | 6 | ❌ | Hedgehog |
+| 1 | 1 | 7 | 6 | ✓ | 0 |
 | 1 | 2 | 7 | 7 | ✓ | 0 |
 | 1 | 3 | 7 | 6 | ❌ | Black Box |
 | 1 | 4 | 7 | 7 | ✓ | 0 |
