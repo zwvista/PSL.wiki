@@ -33,7 +33,7 @@
 | CoffeeAndSugar | Coffee And Sugar | 1 | 17 | 200 | All | | ⭕️ | ⭕️ |
 | CrossroadBlocks | Crossroad Blocks | 3 | 4 | 300 | A few | | | |
 | CrossroadsX | Crossroads X | 3 | 5 | 300 | A few | | ⭕️ | ⭕️ |
-| CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | A few | | ⭕️ | |
+| CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | A few | | ⭕️ | ⭕️ |
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | A few | | ⭕️ | ⭕️ |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | A few | | ⭕️ | |
 | DesertDunes | Desert Dunes | 1 | 17 | 200 | All | ✗ | ⭕️ | ⭕️ |
