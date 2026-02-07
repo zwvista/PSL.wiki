@@ -188,7 +188,7 @@
 | TopArrow | Top Arrow | 2 | 3 | 200 | A few | | | |
 | TraceNumbers | Trace Numbers | 2 | 1 | 200 | All | | ⭕️ | ⭕️ |
 | TrafficWarden | Traffic Warden | 4 | 2 | 400 | A few | | ⭕️ | ⭕️ |
-| TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | A few | | ⭕️ | |
+| TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | A few | | ⭕️ | ⭕️ |
 | Trebuchet | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
 | TurnMeUp | Turn me up | 3 | 2 | 300 | A few | ✗ | ⭕️ | ⭕️ |
 | TurnTwice | Turn Twice | 1 | 15 | 200 | All | | ⭕️ | ⭕️ |
