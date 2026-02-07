@@ -25,7 +25,7 @@
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ✗ | ⭕️ | ⭕️ |
 | CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ❌ | ⭕️ |
 | CastleBailey | Castle Bailey | 1 | 13 | 200 | All | ✗ | ⭕️ | ⭕️ |
-| CastlePatrol | Castle Patrol | 2 | 4 | 200 | A few | | ⭕️ | |
+| CastlePatrol | Castle Patrol | 2 | 4 | 200 | A few | | ⭕️ | ⭕️ |
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
 | CleaningPath | Cleaning Path | 3 | 1 | 300 | A few | | ⭕️ | ⭕️ |
 | Clouds | | 1 | 5 | 51 | All | | ⭕️ | ⭕️ |
