@@ -64,7 +64,7 @@
 | Gardener | | 1 | 7 | 35 | Almost | | ⭕️ | ⭕️ |
 | GardenTunnels | Garden Tunnels | 3 | 4 | 300 | A few | | ⭕️ | ⭕️ |
 | Gems | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ |
-| Guesstris | | 3 | 3 | 300 | All | | ⭕️ | |
+| Guesstris | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ |
 | Hedgehog | | 1 | 1 | 36 | A few | | | |
 | HeliumAndIron | Helium And Iron | 2 | 2 | 200 | All | | ⭕️ | ⭕️ |
 | HiddenClouds | Hidden Clouds | 2 | 7 | 200 | Many | | ⭕️ | ⭕️ |
