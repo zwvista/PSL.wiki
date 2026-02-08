@@ -181,6 +181,7 @@
 | Tents | | 1 | 1 | 39 | All | | ❌ | ⭕️ |
 | TetrominoPegs | Tetromino Pegs | 2 | 5 | 200 | All | | ⭕️ | |
 | TheCityRises | The City Rises | 2 | 7 | 200 | All | | ⭕️ | ⭕️ |
+| TheGreyLabyrinth | The Grey Labyrinth | 4 | 3 | 400 | None | | | |
 | TheMagicNumber | The Magic Number | 4 | 3 | 400 | A few | | | |
 | TheOddBrick | The Odd Brick | 1 | 14 | 160 | All | | ⭕️ | ⭕️ |
 | Thermometers | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ |
