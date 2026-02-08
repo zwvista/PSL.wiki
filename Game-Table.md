@@ -198,6 +198,7 @@
 | 4 | 2 | FunnyNumbers | Funny Numbers |
 | 4 | 2 | JoinMe | Join Me! |
 | 4 | 2 | SlitherCorner |  |
+| 4 | 3 | TheGreyLabyrinth | The Grey Labyrinth |
 | 4 | 3 | StraightAndBendLands | Straight and Bend Lands |
 | 4 | 3 | TheMagicNumber | The Magic Number |
 | 4 | 3 | YouTurnMeOn | You Turn me on |
@@ -242,5 +243,5 @@
 | 3 | 5 | 5 | 5 | ✓ | |
 | 4 | 1 | 7 | 4 | ❌ | Alien Mirror Painting, Fruit Market, SlitherArrowLink |
 | 4 | 2 | 7 | 5 | ❌ | Fold-a-Cube, Black and White Chocolate |
-| 4 | 3 | 7 | 6 | ❌ | The Grey Labyrinth |
+| 4 | 3 | 7 | 7 | ✓ | |
 | 4 | 4 | 4 | 3 | ❌ | Mondrian Domino |
