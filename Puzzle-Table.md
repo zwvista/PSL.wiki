@@ -73,7 +73,7 @@
 | Hidoku | | 1 | 4 | 16 | All | | ⭕️ | ⭕️ |
 | Hitori | | 1 | 2 | 73 | Almost | ✗ | ⭕️ | ⭕️ |
 | HolidayIsland | Holiday Island | 1 | 11 | 74 | All | ✗ | ⭕️ | ⭕️ |
-| InbetweenNurikabe | Inbetween Nurikabe | 3 | 4 | 300 | Almost | | ⭕️ | ⭕️ |
+| InbetweenNurikabe | Inbetween Nurikabe | 3 | 4 | 300 | All | | ⭕️ | ⭕️ |
 | InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ✗ | ⭕️ | ⭕️ |
 | InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
 | IslandConnections | Island Connections | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
