@@ -86,7 +86,7 @@
 | Landscaper | | 1 | 4 | 72 | All | | ⭕️ | ⭕️ |
 | Landscapes | | 1 | 16 | 300 | A few | | | |
 | LiarLiar | Liar Liar | 2 | 2 | 200 | All | | ⭕️ | ⭕️ |
-| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | A few | | | ⭕️ |
+| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | Many | | ⭕️ | ⭕️ |
 | LightenUp | Lighten Up | 1 | 2 | 81 | All | | ⭕️ | ⭕️ |
 | Lighthouses | | 1 | 9 | 36 | All | | ❌ | ⭕️ |
 | LineSweeper | | 1 | 4 | 47 | All | | ⭕️ | ⭕️ |
