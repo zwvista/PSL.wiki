@@ -201,7 +201,7 @@
 | Walls | | 1 | 5 | 111 | All | | ⭕️ | ⭕️ |
 | WallSentinels | Wall Sentinels | 1 | 11 | 19 | All | | ❌ | ⭕️ |
 | Warehouse | | 2 | 8 | 200 | All | | ⭕️ | ⭕️ |
-| WildlifePark | Wildlife Park | 2 | 1 | 200 | All | | ⭕️ | |
+| WildlifePark | Wildlife Park | 2 | 1 | 200 | All | | ⭕️ | ⭕️ |
 | WishSandwich | Wish Sandwich | 2 | 3 | 200 | All | | ⭕️ | ⭕️ |
 | Yalooniq | | 1 | 6 | 11 | All | | ❌ | |
 | YouTurnMeOn | You Turn me on | 4 | 3 | 400 | A few | | ⭕️ | ⭕️ |
