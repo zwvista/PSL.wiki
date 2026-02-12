@@ -179,7 +179,7 @@
 | Tatamino | | 1 | 13 | 170 | A few | ❌ | ⭕️ | ⭕️ |
 | TennerGrid | Tenner Grid | 1 | 7 | 24 | All | | ⭕️ | ⭕️ |
 | Tents | | 1 | 1 | 39 | All | | ❌ | ⭕️ |
-| TetrominoPegs | Tetromino Pegs | 2 | 5 | 200 | All | | ⭕️ | |
+| TetrominoPegs | Tetromino Pegs | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
 | TheCityRises | The City Rises | 2 | 7 | 200 | All | | ⭕️ | ⭕️ |
 | TheGreyLabyrinth | The Grey Labyrinth | 4 | 3 | 400 | None | | | |
 | TheMagicNumber | The Magic Number | 4 | 3 | 400 | A few | | | |
