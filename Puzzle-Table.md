@@ -19,7 +19,7 @@
 | Branches | | 1 | 2 | 52 | All | | ⭕️ | ⭕️ |
 | Bridges | | 1 | 7 | 38 | All | | ❌ | ⭕️ |
 | BusySeas | Busy Seas | 1 | 14 | 160 | All | | ⭕️ | ⭕️ |
-| BWTapa | B&W Tapa | 1 | 9 | 61 | A few | | | ⭕️ |
+| BWTapa | B&W Tapa | 1 | 9 | 33 | A few | | ⭕️ | ⭕️ |
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ |
 | Calcudoku | | 1 | 4 | 9 | All | | ❌ | ⭕️ |
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ✗ | ⭕️ | ⭕️ |
