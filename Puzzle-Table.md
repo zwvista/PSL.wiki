@@ -7,7 +7,7 @@
 | Archipelago | | 1 | 8 | 40 | All | | ❌ | ⭕️ |
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ |
 | AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | A few | | ⭕️ | ⭕️ |
-| BalancedTapas | Balanced Tapas | 1 | 10 | 61 | A few | | | ⭕️ |
+| BalancedTapas | Balanced Tapas | 1 | 10 | 61 | A few | | ⭕️ | ⭕️ |
 | Banquet | | 3 | 2 | 300 | A few | | ⭕️ | |
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ |
 | BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | |
