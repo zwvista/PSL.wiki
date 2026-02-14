@@ -37,7 +37,7 @@
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | DesertDunes | Desert Dunes | 1 | 17 | 200 | All | ❌ | ⭕️ | ⭕️ | |
-| DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | ❌ | ❌ | ⭕️ | |
+| DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | | ⭕️ | ⭕️ | ⭕️ |
 | DigitalPath | Digital Path | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | DigitWorms | Digit Worms | 4 | 1 | 400 | A few | ❌ | ⭕️ | ⭕️ | |
 | DirectionalPlanks | Directional Planks | 3 | 5 | 170 | All | | ⭕️ | ⭕️ | |
