@@ -123,14 +123,14 @@
 | OnlyStraights | Only Straights | 4 | 4 | 400 | A few | | | ⭕️ |
 | Orchards | | 1 | 11 | 88 | All | | ⭕️ | ⭕️ |
 | OverUnder | Over Under | 1 | 15 | 200 | A few | ❌ | ⭕️ | ⭕️ |
-| Pata | | 1 | 9 | 42 | A few | | ⭕️ | ⭕️ |
+| Pata | | 1 | 9 | 42 | All | | ⭕️ | ⭕️ |
 | PaintTheNurikabe | Paint The Nurikabe | 1 | 16 | 220 | All | | ⭕️ | ⭕️ |
 | Pairakabe | | 1 | 12 | 101 | All | | ⭕️ | ⭕️ |
 | ParkingLot | Parking Lot | 1 | 11 | 68 | All | | ⭕️ | ⭕️ |
 | ParkLakes | Park Lakes | 1 | 15 | 200 | All | | ⭕️ | ⭕️ |
 | Parks | | 1 | 1 | 41 | All | | ⭕️ | ⭕️ |
 | PathOnTheHills | Path on the Hills | 3 | 2 | 300 | A few | ❌ | ⭕️ | ⭕️ |
-| PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | A few | | ⭕️ | ⭕️ |
+| PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | All | | ⭕️ | ⭕️ |
 | Picnic | | 3 | 1 | 300 | A few | | | |
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
 | Planets | | 2 | 1 | 200 | A few | | | |
