@@ -124,7 +124,7 @@
 | Orchards | | 1 | 11 | 88 | All | | ⭕️ | ⭕️ |
 | OverUnder | Over Under | 1 | 15 | 200 | A few | ✗ | ⭕️ | ⭕️ |
 | Pata | | 1 | 9 | 36 | A few | | | ⭕️ |
-| PaintTheNurikabe | Paint The Nurikabe | 1 | 16 | 220 | A few | | ⭕️ | |
+| PaintTheNurikabe | Paint The Nurikabe | 1 | 16 | 220 | All | | ⭕️ | ⭕️ |
 | Pairakabe | | 1 | 12 | 101 | All | | ⭕️ | ⭕️ |
 | ParkingLot | Parking Lot | 1 | 11 | 68 | All | | ⭕️ | |
 | ParkLakes | Park Lakes | 1 | 15 | 200 | All | | ⭕️ | ⭕️ |
