@@ -7,12 +7,12 @@
 | Archipelago | | 1 | 8 | 40 | All | | ❌ | ⭕️ | |
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ | |
 | AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | A few | | ⭕️ | ⭕️ | |
-| BalancedTapas | Balanced Tapas | 1 | 10 | 61 | All | | ⭕️ | ⭕️ | |
+| BalancedTapas | Balanced Tapas | 1 | 10 | 61 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Banquet | | 3 | 2 | 300 | Many | ❌ | ⭕️ | | |
-| BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ | |
-| BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | | |
+| BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ | ⭕️ |
+| BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | | ⭕️ |
 | BootyIsland | Booty Island | 1 | 13 | 24 | All | | ❌ | ⭕️ | |
-| BotanicalPark | Botanical Park | 1 | 12 | 24 | All | | ⭕️ | ⭕️ | |
+| BotanicalPark | Botanical Park | 1 | 12 | 24 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BoxItAgain | Box It Again | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
 | BoxItAround | Box It Around | 1 | 8 | 15 | All | | ❌ | ⭕️ | |
 | BoxItUp | Box It Up | 1 | 5 | 15 | All | | ❌ | ⭕️ | |
@@ -30,9 +30,9 @@
 | CleaningPath | Cleaning Path | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | Clouds | | 1 | 5 | 51 | All | | ⭕️ | ⭕️ | |
 | CloudsAndClears | Clouds and Clears | 4 | 3 | 400 | A few | ❌ | ⭕️ | ⭕️ | |
-| CoffeeAndSugar | Coffee And Sugar | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | |
+| CoffeeAndSugar | Coffee And Sugar | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | ⭕️ |
 | CrossroadBlocks | Crossroad Blocks | 3 | 4 | 300 | A few | | | | |
-| CrossroadsX | Crossroads X | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| CrossroadsX | Crossroads X | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
@@ -46,10 +46,10 @@
 | Farmer | | 2 | 2 | 200 | A few | | ⭕️ | | |
 | FenceItUp | Fence It Up | 1 | 7 | 12 | All | | ❌ | ⭕️ | |
 | FenceLits | | 1 | 12 | 50 | All | | ⭕️ | ⭕️ | |
-| FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | ❌ | ⭕️ | ⭕️ | |
+| FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | FencingSheep | Fencing Sheep | 2 | 5 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
 | Fields | | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
-| Fillomino | | 1 | 3 | 145 | Many | ❌ | ⭕️ | ⭕️ | |
+| Fillomino | | 1 | 3 | 145 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | FingerPointing | Finger Pointing | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
 | FloorPlan | Floor Plan | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | FlowerBeds | Flower Beds | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
@@ -77,7 +77,7 @@
 | InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | IslandConnections | Island Connections | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
-| JoinMe | Join Me! | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | |
+| JoinMe | Join Me! | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Kakurasu | | 1 | 8 | 27 | All | | ❌ | ⭕️ | |
 | Kakuro | | 1 | 4 | 131 | A few | | | ⭕️ | |
 | Knightoku | | 1 | 8 | 45 | A few | | | | |
@@ -86,7 +86,7 @@
 | Landscaper | | 1 | 4 | 72 | All | | ⭕️ | ⭕️ | |
 | Landscapes | | 1 | 16 | 300 | A few | | | | |
 | LiarLiar | Liar Liar | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
-| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | Many | ❌ | ⭕️ | ⭕️ | |
+| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | LightenUp | Lighten Up | 1 | 2 | 81 | All | | ⭕️ | ⭕️ | |
 | Lighthouses | | 1 | 9 | 36 | All | | ❌ | ⭕️ | |
 | LineSweeper | | 1 | 4 | 47 | All | | ⭕️ | ⭕️ | |
@@ -111,7 +111,7 @@
 | NewCarpenterSquare | New Carpenter Square | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | Nooks | | 1 | 17 | 200 | Many | ❌ | ⭕️ | | |
 | NorthPoleFishing | North Pole Fishing | 1 | 14 | 200 | All | | ⭕️ | ⭕️ | |
-| NoughtsAndCrosses | Noughts & Crosses | 1 | 16 | 300 | All | | ⭕️ | ⭕️ | |
+| NoughtsAndCrosses | Noughts & Crosses | 1 | 16 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
 | NumberCrossing | Number Crossing | 1 | 17 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | NumberCrosswords | Number Crosswords | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | NumberLink | | 1 | 3 | 154 | Many | ❌ | ⭕️ | ⭕️ | |
@@ -170,7 +170,7 @@
 | Sukrokuro | | 2 | 4 | 200 | A few | | | | |
 | Sumscrapers | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
 | SuspendedGravity | Suspended Gravity | 3 | 1 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
-| Tapa | | 1 | 9 | 67 | All | | ⭕️ | ⭕️ | |
+| Tapa | | 1 | 9 | 67 | All | | ⭕️ | ⭕️ | ⭕️ |
 | TapaIslands | Tapa Islands | 1 | 9 | 39 | Many | ❌ | ⭕️ | ⭕️ | |
 | TapAlike | Tap-Alike | 1 | 10 | 56 | All | ❌ | ⭕️ | ⭕️ | |
 | TapARow | Tap-A-Row | 1 | 10 | 50 | Many | ❌ | ⭕️ | ⭕️ | |
