@@ -22,9 +22,9 @@
 | BWTapa | B&W Tapa | 1 | 9 | 33 | A few | | ⭕️ | ⭕️ |
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ |
 | Calcudoku | | 1 | 4 | 9 | All | | ❌ | ⭕️ |
-| CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ✗ | ⭕️ | ⭕️ |
+| CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ❌ | ⭕️ | ⭕️ |
 | CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ❌ | ⭕️ |
-| CastleBailey | Castle Bailey | 1 | 13 | 200 | All | ✗ | ⭕️ | ⭕️ |
+| CastleBailey | Castle Bailey | 1 | 13 | 200 | All | ❌ | ⭕️ | ⭕️ |
 | CastlePatrol | Castle Patrol | 2 | 4 | 200 | A few | | ⭕️ | ⭕️ |
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
 | CleaningPath | Cleaning Path | 3 | 1 | 300 | A few | | ⭕️ | ⭕️ |
@@ -36,8 +36,8 @@
 | CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | A few | | ⭕️ | ⭕️ |
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | A few | | ⭕️ | ⭕️ |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | A few | | ⭕️ | ⭕️ |
-| DesertDunes | Desert Dunes | 1 | 17 | 200 | All | ✗ | ⭕️ | ⭕️ |
-| DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | ✗ | ❌ | ⭕️ |
+| DesertDunes | Desert Dunes | 1 | 17 | 200 | All | ❌ | ⭕️ | ⭕️ |
+| DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | ❌ | ❌ | ⭕️ |
 | DigitalPath | Digital Path | 2 | 2 | 200 | All | | ⭕️ | ⭕️ |
 | DigitWorms | Digit Worms | 4 | 1 | 400 | A few | | ⭕️ | ⭕️ |
 | DirectionalPlanks | Directional Planks | 3 | 5 | 170 | All | | ⭕️ | ⭕️ |
@@ -46,9 +46,9 @@
 | Farmer | | 2 | 2 | 200 | A few | | ⭕️ | |
 | FenceItUp | Fence It Up | 1 | 7 | 12 | All | | ❌ | ⭕️ |
 | FenceLits | | 1 | 12 | 50 | All | | ⭕️ | ⭕️ |
-| FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | ✗ | ⭕️ | ⭕️ |
+| FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | ❌ | ⭕️ | ⭕️ |
 | FencingSheep | Fencing Sheep | 2 | 5 | 200 | Almost | | ⭕️ | ⭕️ |
-| Fields | | 2 | 1 | 200 | Many | ✗ | ⭕️ | ⭕️ |
+| Fields | | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ |
 | Fillomino | | 1 | 3 | 145 | Many | | ⭕️ | ⭕️ |
 | FingerPointing | Finger Pointing | 3 | 5 | 300 | A few | | ⭕️ | ⭕️ |
 | FloorPlan | Floor Plan | 3 | 1 | 300 | A few | | ⭕️ | ⭕️ |
@@ -71,10 +71,10 @@
 | HiddenPath | Hidden Path | 1 | 3 | 6 | All | | ❌ | ⭕️ |
 | HiddenStars | Hidden Stars | 1 | 2 | 14 | All | | ❌ | ⭕️ |
 | Hidoku | | 1 | 4 | 16 | All | | ⭕️ | ⭕️ |
-| Hitori | | 1 | 2 | 73 | Almost | ✗ | ⭕️ | ⭕️ |
-| HolidayIsland | Holiday Island | 1 | 11 | 74 | All | ✗ | ⭕️ | ⭕️ |
+| Hitori | | 1 | 2 | 73 | Almost | ❌ | ⭕️ | ⭕️ |
+| HolidayIsland | Holiday Island | 1 | 11 | 74 | All | ❌ | ⭕️ | ⭕️ |
 | InbetweenNurikabe | Inbetween Nurikabe | 3 | 4 | 300 | All | | ⭕️ | ⭕️ |
-| InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ✗ | ⭕️ | ⭕️ |
+| InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ❌ | ⭕️ | ⭕️ |
 | InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
 | IslandConnections | Island Connections | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
 | JoinMe | Join Me! | 4 | 2 | 400 | A few | | ⭕️ | ⭕️ |
@@ -114,7 +114,7 @@
 | NoughtsAndCrosses | Noughts & Crosses | 1 | 16 | 300 | All | | ⭕️ | ⭕️ |
 | NumberCrossing | Number Crossing | 1 | 17 | 200 | Many | | ⭕️ | ⭕️ |
 | NumberCrosswords | Number Crosswords | 2 | 1 | 200 | All | | ⭕️ | ⭕️ |
-| NumberLink | | 1 | 3 | 154 | Many | ✗ | ⭕️ | ⭕️ |
+| NumberLink | | 1 | 3 | 154 | Many | ❌ | ⭕️ | ⭕️ |
 | NumberPath | Number Path | 1 | 15 | 260 | All | | ⭕️ | ⭕️ |
 | Nurikabe | | 1 | 1 | 47 | All | | ⭕️ | ⭕️ |
 | OddsAreEven | Odds Are Even | 1 | 7 | 56 | A few | | | |
@@ -122,14 +122,14 @@
 | OnlyBends | Only Bends | 4 | 1 | 400 | All | | ⭕️ | ⭕️ |
 | OnlyStraights | Only Straights | 4 | 4 | 400 | A few | | | ⭕️ |
 | Orchards | | 1 | 11 | 88 | All | | ⭕️ | ⭕️ |
-| OverUnder | Over Under | 1 | 15 | 200 | A few | ✗ | ⭕️ | ⭕️ |
+| OverUnder | Over Under | 1 | 15 | 200 | A few | ❌ | ⭕️ | ⭕️ |
 | Pata | | 1 | 9 | 36 | A few | | | ⭕️ |
 | PaintTheNurikabe | Paint The Nurikabe | 1 | 16 | 220 | All | | ⭕️ | ⭕️ |
 | Pairakabe | | 1 | 12 | 101 | All | | ⭕️ | ⭕️ |
 | ParkingLot | Parking Lot | 1 | 11 | 68 | All | | ⭕️ | ⭕️ |
 | ParkLakes | Park Lakes | 1 | 15 | 200 | All | | ⭕️ | ⭕️ |
 | Parks | | 1 | 1 | 41 | All | | ⭕️ | ⭕️ |
-| PathOnTheHills | Path on the Hills | 3 | 2 | 300 | A few | ✗ | ⭕️ | ⭕️ |
+| PathOnTheHills | Path on the Hills | 3 | 2 | 300 | A few | ❌ | ⭕️ | ⭕️ |
 | PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | A few | | ⭕️ | ⭕️ |
 | Picnic | | 3 | 1 | 300 | A few | | | |
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ |
@@ -144,24 +144,24 @@
 | PowerGrid | Power Grid | 1 | 14 | 220 | All | | ⭕️ | ⭕️ |
 | ProductSentinels | Product Sentinels | 1 | 11 | 19 | All | | ❌ | ⭕️ |
 | Rabbits | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ |
-| RippleEffect | Ripple Effect | 1 | 5 | 152 | A few | ✗ | ⭕️ | ⭕️ |
+| RippleEffect | Ripple Effect | 1 | 5 | 152 | A few | ❌ | ⭕️ | ⭕️ |
 | RobotCrosswords | Robot Crosswords | 1 | 13 | 200 | All | | ⭕️ | ⭕️ |
-| RobotFences | Robot Fences | 1 | 13 | 150 | Many | ✗ | ⭕️ | ⭕️ |
-| Rome | | 2 | 2 | 200 | Many | ✗ | ⭕️ | ⭕️ |
+| RobotFences | Robot Fences | 1 | 13 | 150 | Many | ❌ | ⭕️ | ⭕️ |
+| Rome | | 2 | 2 | 200 | Many | ❌ | ⭕️ | ⭕️ |
 | Rooms | | 1 | 5 | 8 | All | | ❌ | ⭕️ |
 | RunInALoop | Run in a Loop | 2 | 3 | 200 | All | | ⭕️ | ⭕️ |
 | Sentinels | | 1 | 3 | 54 | All | | ⭕️ | ⭕️ |
-| SheepAndWolves | Sheep & Wolves | 1 | 12 | 100 | All | ✗ | ⭕️ | ⭕️ |
+| SheepAndWolves | Sheep & Wolves | 1 | 12 | 100 | All | ❌ | ⭕️ | ⭕️ |
 | ShopAndGas | Shop & Gas | 1 | 10 | 36 | All | | ⭕️ | ⭕️ |
 | Skyscrapers | | 1 | 1 | 30 | All | | ❌ | ⭕️ |
 | SlantedMaze | Slanted Maze | 1 | 6 | 9 | All | | ❌ | |
-| SlitherCorner | | 4 | 2 | 400 | Many | ✗ | ⭕️ | ⭕️ |
+| SlitherCorner | | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ |
 | SlitherLink | | 1 | 3 | 68 | All | | ⭕️ | ⭕️ |
 | Snail | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ |
-| Snake | | 1 | 16 | 275 | Many | ✗ | ⭕️ | ⭕️ |
+| Snake | | 1 | 16 | 275 | Many | ❌ | ⭕️ | ⭕️ |
 | SnakeIslands | Snake Islands | 3 | 3 | 300 | None | | | |
 | SnakeMaze | Snake Maze | 2 | 7 | 200 | All | | ⭕️ | |
-| Snakeomino | Snake-omino | 2 | 4 | 200 | Many | ✗ | ⭕️ | |
+| Snakeomino | Snake-omino | 2 | 4 | 200 | Many | ❌ | ⭕️ | |
 | Square100 | Square 100 | 1 | 10 | 40 | All | | ❌ | ⭕️ |
 | Stacks | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ |
 | Steps | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
@@ -171,10 +171,10 @@
 | Sumscrapers | | 1 | 6 | 20 | All | | ❌ | ⭕️ |
 | SuspendedGravity | Suspended Gravity | 3 | 1 | 300 | A few | | ⭕️ | ⭕️ |
 | Tapa | | 1 | 9 | 67 | All | | ⭕️ | ⭕️ |
-| TapaIslands | Tapa Islands | 1 | 9 | 39 | Many | ✗ | ⭕️ | ⭕️ |
-| TapAlike | Tap-Alike | 1 | 10 | 56 | All | ✗ | ⭕️ | ⭕️ |
-| TapARow | Tap-A-Row | 1 | 10 | 50 | Many | ✗ | ⭕️ | ⭕️ |
-| TapDifferently | Tap Differently | 1 | 10 | 40 | All | ✗ | ⭕️ | ⭕️ |
+| TapaIslands | Tapa Islands | 1 | 9 | 39 | Many | ❌ | ⭕️ | ⭕️ |
+| TapAlike | Tap-Alike | 1 | 10 | 56 | All | ❌ | ⭕️ | ⭕️ |
+| TapARow | Tap-A-Row | 1 | 10 | 50 | Many | ❌ | ⭕️ | ⭕️ |
+| TapDifferently | Tap Differently | 1 | 10 | 40 | All | ❌ | ⭕️ | ⭕️ |
 | Tatami | | 1 | 2 | 200 | Many | | ⭕️ | ⭕️ |
 | Tatamino | | 1 | 13 | 170 | A few | ❌ | ⭕️ | ⭕️ |
 | TennerGrid | Tenner Grid | 1 | 7 | 24 | All | | ⭕️ | ⭕️ |
@@ -191,11 +191,11 @@
 | TrafficWarden | Traffic Warden | 4 | 2 | 400 | A few | | ⭕️ | ⭕️ |
 | TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | A few | | ⭕️ | ⭕️ |
 | Trebuchet | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
-| TurnMeUp | Turn me up | 3 | 2 | 300 | A few | ✗ | ⭕️ | ⭕️ |
+| TurnMeUp | Turn me up | 3 | 2 | 300 | A few | ❌ | ⭕️ | ⭕️ |
 | TurnTwice | Turn Twice | 1 | 15 | 200 | All | | ⭕️ | ⭕️ |
 | Underground | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ |
 | UnreliableHints | Unreliable hints | 2 | 5 | 200 | All | | ⭕️ | |
-| Unseen | | 3 | 4 | 300 | All | ✗ | ⭕️ | ⭕️ |
+| Unseen | | 3 | 4 | 300 | All | ❌ | ⭕️ | ⭕️ |
 | Venice | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ |
 | WallHints | Wall Hints | 2 | 4 | 200 | All | | ⭕️ | ⭕️ |
 | Walls | | 1 | 5 | 111 | All | | ⭕️ | ⭕️ |
