@@ -8,7 +8,7 @@
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ |
 | AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | A few | | ⭕️ | ⭕️ |
 | BalancedTapas | Balanced Tapas | 1 | 10 | 61 | All | | ⭕️ | ⭕️ |
-| Banquet | | 3 | 2 | 300 | A few | | ⭕️ | |
+| Banquet | | 3 | 2 | 300 | Many | ❌ | ⭕️ | |
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ |
 | BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | |
 | BootyIsland | Booty Island | 1 | 13 | 24 | All | | ❌ | ⭕️ |
