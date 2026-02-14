@@ -29,7 +29,7 @@
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ |
 | CleaningPath | Cleaning Path | 3 | 1 | 300 | A few | | ⭕️ | ⭕️ |
 | Clouds | | 1 | 5 | 51 | All | | ⭕️ | ⭕️ |
-| CloudsAndClears | Clouds and Clears | 4 | 3 | 400 | A few | | ⭕️ | |
+| CloudsAndClears | Clouds and Clears | 4 | 3 | 400 | A few | | ⭕️ | ⭕️ |
 | CoffeeAndSugar | Coffee And Sugar | 1 | 17 | 200 | All | | ⭕️ | ⭕️ |
 | CrossroadBlocks | Crossroad Blocks | 3 | 4 | 300 | A few | | | |
 | CrossroadsX | Crossroads X | 3 | 5 | 300 | A few | | ⭕️ | ⭕️ |
