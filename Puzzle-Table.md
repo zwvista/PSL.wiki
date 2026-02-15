@@ -76,7 +76,7 @@
 | InbetweenNurikabe | Inbetween Nurikabe | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
-| IslandConnections | Island Connections | 2 | 5 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| IslandConnections | Island Connections | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | JoinMe | Join Me! | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Kakurasu | | 1 | 8 | 27 | All | | ❌ | ⭕️ | |
 | Kakuro | | 1 | 4 | 131 | A few | | | ⭕️ | |
