@@ -127,7 +127,7 @@
 | PaintTheNurikabe | Paint The Nurikabe | 1 | 16 | 220 | All | | ⭕️ | ⭕️ | |
 | Pairakabe | | 1 | 12 | 101 | All | | ⭕️ | ⭕️ | |
 | ParkingLot | Parking Lot | 1 | 11 | 68 | All | | ⭕️ | ⭕️ | |
-| ParkLakes | Park Lakes | 1 | 15 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| ParkLakes | Park Lakes | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
 | Parks | | 1 | 1 | 41 | All | | ⭕️ | ⭕️ | ⭕️ |
 | PathOnTheHills | Path on the Hills | 3 | 2 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
 | PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | |
