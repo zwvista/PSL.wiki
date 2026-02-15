@@ -94,7 +94,7 @@
 | LoopAndBlocks | Loop and Blocks | 2 | 7 | 200 | A few | ❌ | ⭕️ | ⭕️ | |
 | Loopy | | 1 | 5 | 9 | All | | ❌ | ⭕️ | |
 | Magnets | | 1 | 2 | 119 | Many | ❌ | ⭕️ | ⭕️ | |
-| MakeTheDifference | Make the Difference | 3 | 4 | 300 | Almost | ❌ | ⭕️ | ⭕️ | |
+| MakeTheDifference | Make the Difference | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | Masyu | | 1 | 3 | 170 | All | | ⭕️ | ⭕️ | |
 | Mathrax | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
 | MineShips | Mine Ships | 1 | 8 | 230 | Many | ❌ | ⭕️ | ⭕️ | |
