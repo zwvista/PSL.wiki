@@ -19,7 +19,7 @@
 | Branches | | 1 | 2 | 52 | All | | ⭕️ | ⭕️ | |
 | Bridges | | 1 | 7 | 38 | All | | ❌ | ⭕️ | |
 | BusySeas | Busy Seas | 1 | 14 | 160 | All | | ⭕️ | ⭕️ | |
-| BWTapa | B&W Tapa | 1 | 9 | 33 | Almost | ❌ | ⭕️ | ⭕️ | |
+| BWTapa | B&W Tapa | 1 | 9 | 33 | All | ❌ | ⭕️ | ⭕️ | |
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Calcudoku | | 1 | 4 | 9 | All | | ❌ | ⭕️ | |
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ❌ | ⭕️ | ⭕️ | |
@@ -187,7 +187,7 @@
 | Thermometers | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ | |
 | TierraDelFuego | Tierra Del Fuego | 1 | 11 | 82 | All | | ⭕️ | ⭕️ | |
 | TopArrow | Top Arrow | 2 | 3 | 200 | A few | | | | |
-| TraceNumbers | Trace Numbers | 2 | 1 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| TraceNumbers | Trace Numbers | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | TrafficWarden | Traffic Warden | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | |
 | TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Trebuchet | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
