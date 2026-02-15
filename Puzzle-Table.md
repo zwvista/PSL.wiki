@@ -145,7 +145,7 @@
 | ProductSentinels | Product Sentinels | 1 | 11 | 19 | All | | ❌ | ⭕️ | |
 | Rabbits | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | RippleEffect | Ripple Effect | 1 | 5 | 152 | A few | ❌ | ⭕️ | ⭕️ | |
-| RobotCrosswords | Robot Crosswords | 1 | 13 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| RobotCrosswords | Robot Crosswords | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
 | RobotFences | Robot Fences | 1 | 13 | 150 | Many | ❌ | ⭕️ | ⭕️ | |
 | Rome | | 2 | 2 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Rooms | | 1 | 5 | 8 | All | | ❌ | ⭕️ | |
