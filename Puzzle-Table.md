@@ -17,7 +17,7 @@
 | BoxItAround | Box It Around | 1 | 8 | 15 | All | | ❌ | ⭕️ | |
 | BoxItUp | Box It Up | 1 | 5 | 15 | All | | ❌ | ⭕️ | |
 | Branches | | 1 | 2 | 52 | All | | ⭕️ | ⭕️ | |
-| Bridges | | 1 | 7 | 38 | All | | ❌ | ⭕️ | |
+| Bridges | | 1 | 7 | 38 | All | | ⭕️ | ⭕️ | |
 | BusySeas | Busy Seas | 1 | 14 | 160 | All | | ⭕️ | ⭕️ | |
 | BWTapa | B&W Tapa | 1 | 9 | 33 | All | ❌ | ⭕️ | ⭕️ | |
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
@@ -46,7 +46,7 @@
 | Farmer | | 2 | 2 | 200 | A few | | ⭕️ | | |
 | FenceItUp | Fence It Up | 1 | 7 | 12 | All | | ❌ | ⭕️ | |
 | FenceLits | | 1 | 12 | 50 | All | | ⭕️ | ⭕️ | |
-| FenceSentinels | Fence Sentinels | 1 | 12 | 84 | Almost | ❌ | ⭕️ | ⭕️ | ⭕️ |
+| FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | | ⭕️ | ⭕️ | ⭕️ |
 | FencingSheep | Fencing Sheep | 2 | 5 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
 | Fields | | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Fillomino | | 1 | 3 | 145 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
