@@ -109,7 +109,7 @@
 | Mosaik | | 1 | 4 | 8 | All | | ❌ | ⭕️ | |
 | Neighbours | | 1 | 8 | 123 | Many | ❌ | ⭕️ | ⭕️ | |
 | NewCarpenterSquare | New Carpenter Square | 3 | 3 | 300 | Almost | ❌ | ⭕️ | ⭕️ | |
-| Nooks | | 1 | 17 | 200 | Many | ❌ | ⭕️ | | |
+| Nooks | | 1 | 17 | 200 | All | | ⭕️ | | |
 | NorthPoleFishing | North Pole Fishing | 1 | 14 | 200 | All | | ⭕️ | ⭕️ | |
 | NoughtsAndCrosses | Noughts & Crosses | 1 | 16 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
 | NumberCrossing | Number Crossing | 1 | 17 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
