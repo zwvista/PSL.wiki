@@ -169,7 +169,7 @@
 | StraightAndTurn | Straight and Turn | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Sukrokuro | | 2 | 4 | 200 | A few | | | | |
 | Sumscrapers | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
-| SuspendedGravity | Suspended Gravity | 3 | 1 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| SuspendedGravity | Suspended Gravity | 3 | 1 | 300 | A few | ❌ | | | |
 | Tapa | | 1 | 9 | 67 | All | | ⭕️ | ⭕️ | ⭕️ |
 | TapaIslands | Tapa Islands | 1 | 9 | 39 | Many | ❌ | ⭕️ | ⭕️ | |
 | TapAlike | Tap-Alike | 1 | 10 | 56 | All | ❌ | ⭕️ | ⭕️ | |
