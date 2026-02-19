@@ -47,7 +47,7 @@
 | FenceItUp | Fence It Up | 1 | 7 | 12 | All | | ❌ | ⭕️ | |
 | FenceLits | | 1 | 12 | 50 | All | | ⭕️ | ⭕️ | |
 | FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | | ⭕️ | ⭕️ | ⭕️ |
-| FencingSheep | Fencing Sheep | 2 | 5 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| FencingSheep | Fencing Sheep | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | Fields | | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Fillomino | | 1 | 3 | 145 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | FingerPointing | Finger Pointing | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
