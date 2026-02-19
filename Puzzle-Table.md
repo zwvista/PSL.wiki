@@ -108,7 +108,7 @@
 | MoreOrLess | More Or Less | 1 | 7 | 23 | A few | | | | |
 | Mosaik | | 1 | 4 | 8 | All | | ❌ | ⭕️ | |
 | Neighbours | | 1 | 8 | 123 | Many | ❌ | ⭕️ | ⭕️ | |
-| NewCarpenterSquare | New Carpenter Square | 3 | 3 | 300 | Almost | ❌ | ⭕️ | ⭕️ | |
+| NewCarpenterSquare | New Carpenter Square | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | Nooks | | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | |
 | NorthPoleFishing | North Pole Fishing | 1 | 14 | 200 | All | | ⭕️ | ⭕️ | |
 | NoughtsAndCrosses | Noughts & Crosses | 1 | 16 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
