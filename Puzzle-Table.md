@@ -98,7 +98,7 @@
 | Masyu | | 1 | 3 | 170 | All | | ⭕️ | ⭕️ | |
 | Mathrax | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
 | MineShips | Mine Ships | 1 | 8 | 230 | Many | ❌ | ⭕️ | ⭕️ | |
-| MineSlither | | 4 | 3 | 400 | A few | ❌ | ⭕️ | ⭕️ | |
+| MineSlither | | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Minesweeper | | 1 | 6 | 24 | All | | ❌ | ⭕️ | |
 | MiniLits | Mini-Lits | 1 | 14 | 21 | All | | ⭕️ | ⭕️ | |
 | Mirrors | | 1 | 10 | 45 | All | | ⭕️ | ⭕️ | |
