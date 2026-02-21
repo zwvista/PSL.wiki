@@ -91,7 +91,7 @@
 | Lighthouses | | 1 | 9 | 36 | All | | ❌ | ⭕️ | |
 | LineSweeper | | 1 | 4 | 47 | All | | ⭕️ | ⭕️ | |
 | Lits | | 1 | 12 | 22 | All | | ❌ | ⭕️ | |
-| LoopAndBlocks | Loop and Blocks | 2 | 7 | 200 | A few | ❌ | ⭕️ | ⭕️ | |
+| LoopAndBlocks | Loop and Blocks | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Loopy | | 1 | 5 | 9 | All | | ❌ | ⭕️ | |
 | Magnets | | 1 | 2 | 119 | Many | ❌ | ⭕️ | ⭕️ | |
 | MakeTheDifference | Make the Difference | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
