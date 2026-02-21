@@ -203,7 +203,7 @@
 | Warehouse | | 2 | 8 | 200 | All | | ⭕️ | ⭕️ | |
 | WildlifePark | Wildlife Park | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | WishSandwich | Wish Sandwich | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
-| Yalooniq | | 1 | 6 | 11 | All | | ❌ | | |
+| Yalooniq | | 1 | 6 | 11 | All | | ❌ | ⭕️ | |
 | YouTurnMeOn | You Turn me on | 4 | 3 | 400 | A few | ❌ | ⭕️ | ⭕️ | |
 | ZenGardens | Zen Gardens | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | ZenLandscaper | Zen Landscaper | 1 | 15 | 100 | All | | ⭕️ | ⭕️ | |
