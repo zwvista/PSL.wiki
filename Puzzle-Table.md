@@ -101,7 +101,7 @@
 | MineSlither | | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Minesweeper | | 1 | 6 | 24 | All | | ❌ | ⭕️ | |
 | MiniLits | Mini-Lits | 1 | 14 | 21 | All | | ⭕️ | ⭕️ | |
-| Mirrors | | 1 | 10 | 45 | All | | ⭕️ | ⭕️ | |
+| Mirrors | | 1 | 10 | 45 | All | | ⭕️ | ⭕️ | ⭕️ |
 | MirrorsExtended | Mirrors, extended | 2 | 4 | 200 | None | ❌ | | | |
 | MixedTatamis | Mixed Tatamis | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
 | MondrianLoop | Mondrian Loop | 4 | 2 | 400 | Many | ❌ | ⭕️ | | |
