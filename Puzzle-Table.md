@@ -39,7 +39,7 @@
 | DesertDunes | Desert Dunes | 1 | 17 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
 | DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | | ⭕️ | ⭕️ | ⭕️ |
 | DigitalPath | Digital Path | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
-| DigitWorms | Digit Worms | 4 | 1 | 400 | A few | ❌ | ⭕️ | ⭕️ | |
+| DigitWorms | Digit Worms | 4 | 1 | 400 | All | | ⭕️ | ⭕️ | |
 | DirectionalPlanks | Directional Planks | 3 | 5 | 170 | Almost | ❌ | ⭕️ | ⭕️ | |
 | DisconnectFour | Disconnect Four | 1 | 11 | 157 | All | | ⭕️ | ⭕️ | |
 | Domino | | 1 | 5 | 7 | All | | ❌ | ⭕️ | |
