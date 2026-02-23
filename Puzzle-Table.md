@@ -104,7 +104,7 @@
 | Mirrors | | 1 | 10 | 45 | All | | ⭕️ | ⭕️ | ⭕️ |
 | MirrorsExtended | Mirrors, extended | 2 | 4 | 200 | None | ❌ | | | |
 | MixedTatamis | Mixed Tatamis | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
-| MondrianLoop | Mondrian Loop | 4 | 2 | 400 | Many | ❌ | ⭕️ | | |
+| MondrianLoop | Mondrian Loop | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
 | MoreOrLess | More Or Less | 1 | 7 | 23 | A few | | | | |
 | Mosaik | | 1 | 4 | 8 | All | | ❌ | ⭕️ | |
 | Neighbours | | 1 | 8 | 123 | Many | ❌ | ⭕️ | ⭕️ | |
