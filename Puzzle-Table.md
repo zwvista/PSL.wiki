@@ -54,7 +54,7 @@
 | FloorPlan | Floor Plan | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | FlowerBeds | Flower Beds | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | FlowerbedShrubs | Flowerbed Shrubs | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
-| FlowerOMino | Flower-O-Mino | 4 | 1 | 400 | All | | ⭕️ | | |
+| FlowerOMino | Flower-O-Mino | 4 | 1 | 400 | All | | ⭕️ | ⭕️ | |
 | FourMeNot | Four-Me-Not | 1 | 9 | 40 | All | | ⭕️ | ⭕️ | |
 | FreePlanks | Free Planks | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | FunnyNumbers | Funny Numbers | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
