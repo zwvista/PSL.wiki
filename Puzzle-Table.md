@@ -186,7 +186,7 @@
 | TheOddBrick | The Odd Brick | 1 | 14 | 160 | All | | ⭕️ | ⭕️ | |
 | Thermometers | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ | |
 | TierraDelFuego | Tierra Del Fuego | 1 | 11 | 82 | All | | ⭕️ | ⭕️ | |
-| TopArrow | Top Arrow | 2 | 3 | 200 | A few | | ⭕️ | | |
+| TopArrow | Top Arrow | 2 | 3 | 200 | Many | ❌ | ⭕️ | | |
 | TraceNumbers | Trace Numbers | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | TrafficWarden | Traffic Warden | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | |
 | TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
