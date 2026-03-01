@@ -25,7 +25,7 @@
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ❌ | ⭕️ | ⭕️ | |
 | CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ❌ | ⭕️ | |
 | CastleBailey | Castle Bailey | 1 | 13 | 200 | All | ❌ | ⭕️ | ⭕️ | |
-| CastlePatrol | Castle Patrol | 2 | 4 | 200 | A few | ❌ | ⭕️ | ⭕️ | |
+| CastlePatrol | Castle Patrol | 2 | 4 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | CleaningPath | Cleaning Path | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | Clouds | | 1 | 5 | 51 | All | | ⭕️ | ⭕️ | |
@@ -34,7 +34,7 @@
 | CrossroadBlocks | Crossroad Blocks | 3 | 4 | 300 | A few | | | | |
 | CrossroadsX | Crossroads X | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
-| CulturedBranches | Cultured Branches | 3 | 3 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| CulturedBranches | Cultured Branches | 3 | 3 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | DesertDunes | Desert Dunes | 1 | 17 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
 | DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | | ⭕️ | ⭕️ | ⭕️ |
@@ -50,7 +50,7 @@
 | FencingSheep | Fencing Sheep | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | Fields | | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Fillomino | | 1 | 3 | 145 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
-| FingerPointing | Finger Pointing | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| FingerPointing | Finger Pointing | 3 | 5 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | FloorPlan | Floor Plan | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | FlowerBeds | Flower Beds | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | FlowerbedShrubs | Flowerbed Shrubs | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
@@ -58,11 +58,11 @@
 | FourMeNot | Four-Me-Not | 1 | 9 | 40 | All | | ⭕️ | ⭕️ | |
 | FreePlanks | Free Planks | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | FunnyNumbers | Funny Numbers | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
-| FussyWaiter | Fussy Waiter | 1 | 15 | 141 | A few | | | | |
+| FussyWaiter | Fussy Waiter | 1 | 15 | 141 | A few | | ⭕️ | | |
 | Futoshiki | | 1 | 2 | 190 | All | | ⭕️ | ⭕️ | |
 | Galaxies | | 1 | 4 | 24 | All | | ⭕️ | ⭕️ | |
 | Gardener | | 1 | 7 | 35 | Almost | ❌ | ⭕️ | ⭕️ | |
-| GardenTunnels | Garden Tunnels | 3 | 4 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| GardenTunnels | Garden Tunnels | 3 | 4 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | Gems | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Guesstris | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | Hedgehog | | 1 | 1 | 36 | A few | | | | |
@@ -75,7 +75,7 @@
 | HolidayIsland | Holiday Island | 1 | 11 | 74 | All | ❌ | ⭕️ | ⭕️ | |
 | InbetweenNurikabe | Inbetween Nurikabe | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
-| InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | IslandConnections | Island Connections | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | JoinMe | Join Me! | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Kakurasu | | 1 | 8 | 27 | All | | ❌ | ⭕️ | |
@@ -97,7 +97,7 @@
 | MakeTheDifference | Make the Difference | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | Masyu | | 1 | 3 | 170 | All | | ⭕️ | ⭕️ | |
 | Mathrax | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
-| MineShips | Mine Ships | 1 | 8 | 230 | Many | ❌ | ⭕️ | ⭕️ | |
+| MineShips | Mine Ships | 1 | 8 | 230 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | MineSlither | | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Minesweeper | | 1 | 6 | 24 | All | | ❌ | ⭕️ | |
 | MiniLits | Mini-Lits | 1 | 14 | 21 | All | | ⭕️ | ⭕️ | |
@@ -129,7 +129,7 @@
 | ParkingLot | Parking Lot | 1 | 11 | 68 | All | | ⭕️ | ⭕️ | |
 | ParkLakes | Park Lakes | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
 | Parks | | 1 | 1 | 41 | All | | ⭕️ | ⭕️ | ⭕️ |
-| PathOnTheHills | Path on the Hills | 3 | 2 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| PathOnTheHills | Path on the Hills | 3 | 2 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | |
 | Picnic | | 3 | 1 | 300 | A few | | | | |
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
@@ -138,7 +138,7 @@
 | PleaseComeBack | Please come back | 4 | 1 | 400 | All | | ⭕️ | ⭕️ | |
 | PlugItIn | Plug it in | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | Pointing | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
-| PondCamping | Pond camping | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| PondCamping | Pond camping | 3 | 5 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | PondsAndFlowerbeds | Ponds and Flowerbeds | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | PouringWater | Pouring Water | 2 | 3 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | PowerGrid | Power Grid | 1 | 14 | 220 | All | | ⭕️ | ⭕️ | |
@@ -191,7 +191,7 @@
 | TrafficWarden | Traffic Warden | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | |
 | TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Trebuchet | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
-| TurnMeUp | Turn me up | 3 | 2 | 300 | A few | ❌ | ⭕️ | ⭕️ | |
+| TurnMeUp | Turn me up | 3 | 2 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | TurnTwice | Turn Twice | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
 | Underground | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | UnreliableHints | Unreliable hints | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
