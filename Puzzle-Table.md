@@ -144,7 +144,7 @@
 | PowerGrid | Power Grid | 1 | 14 | 220 | All | | ⭕️ | ⭕️ | |
 | ProductSentinels | Product Sentinels | 1 | 11 | 19 | All | | ❌ | ⭕️ | |
 | Rabbits | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
-| RippleEffect | Ripple Effect | 1 | 5 | 152 | A few | ❌ | ⭕️ | ⭕️ | |
+| RippleEffect | Ripple Effect | 1 | 5 | 152 | All | | ⭕️ | ⭕️ | |
 | RobotCrosswords | Robot Crosswords | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
 | RobotFences | Robot Fences | 1 | 13 | 150 | Many | ❌ | ⭕️ | ⭕️ | |
 | Rome | | 2 | 2 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
