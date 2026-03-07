@@ -84,7 +84,7 @@
 | Kropki | | 1 | 6 | 22 | A few | | | ⭕️ | |
 | LakesAndMeadows | Lakes and Meadows | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | Landscaper | | 1 | 4 | 72 | All | | ⭕️ | ⭕️ | |
-| Landscapes | | 1 | 16 | 300 | A few | | | | |
+| Landscapes | | 1 | 16 | 300 | All | | ⭕️ | ⭕️ | |
 | LiarLiar | Liar Liar | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | LightBattleShips | Light Battle Ships | 1 | 13 | 185 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
 | LightenUp | Lighten Up | 1 | 2 | 81 | All | | ⭕️ | ⭕️ | |
