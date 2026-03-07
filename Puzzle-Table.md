@@ -32,7 +32,7 @@
 | CloudsAndClears | Clouds and Clears | 4 | 3 | 400 | A few | ❌ | ⭕️ | ⭕️ | |
 | CoffeeAndSugar | Coffee And Sugar | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | ⭕️ |
 | CrossroadBlocks | Crossroad Blocks | 3 | 4 | 300 | A few | | | | |
-| CrossroadsX | Crossroads X | 3 | 5 | 300 | A few | ❌ | ⭕️ | ⭕️ | ⭕️ |
+| CrossroadsX | Crossroads X | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
 | CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
