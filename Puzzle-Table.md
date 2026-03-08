@@ -175,7 +175,7 @@
 | TapAlike | Tap-Alike | 1 | 10 | 56 | All | ❌ | ⭕️ | ⭕️ | |
 | TapARow | Tap-A-Row | 1 | 10 | 50 | Many | ❌ | ⭕️ | ⭕️ | |
 | TapDifferently | Tap Differently | 1 | 10 | 40 | All | ❌ | ⭕️ | ⭕️ | |
-| Tatami | | 1 | 2 | 200 | Many | | ⭕️ | ⭕️ | |
+| Tatami | | 1 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | Tatamino | | 1 | 13 | 170 | All | | ⭕️ | ⭕️ | |
 | TennerGrid | Tenner Grid | 1 | 7 | 24 | All | | ⭕️ | ⭕️ | |
 | Tents | | 1 | 1 | 39 | All | | ❌ | ⭕️ | |
