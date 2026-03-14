@@ -159,7 +159,7 @@
 | SlitherLink | | 1 | 3 | 68 | All | | ⭕️ | ⭕️ | |
 | Snail | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ | |
 | Snake | | 1 | 16 | 275 | Many | ❌ | ⭕️ | ⭕️ | |
-| SnakeIslands | Snake Islands | 3 | 3 | 300 | None | ❌ | | | |
+| SnakeIslands | Snake Islands | 3 | 3 | 300 | Many | ❌ | | | |
 | SnakeMaze | Snake Maze | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Snakeomino | Snake-omino | 2 | 4 | 200 | All | ❌ | ⭕️ | ⭕️ | |
 | Square100 | Square 100 | 1 | 10 | 40 | All | | ❌ | ⭕️ | |
