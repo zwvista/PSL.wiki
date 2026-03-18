@@ -58,7 +58,7 @@
 | FourMeNot | Four-Me-Not | 1 | 9 | 40 | All | | ⭕️ | ⭕️ | |
 | FreePlanks | Free Planks | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | FunnyNumbers | Funny Numbers | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
-| FussyWaiter | Fussy Waiter | 1 | 15 | 141 | Many | ❌ | ⭕️ | | |
+| FussyWaiter | Fussy Waiter | 1 | 15 | 141 | Many | ❌ | ⭕️ | ⭕️ | |
 | Futoshiki | | 1 | 2 | 190 | All | | ⭕️ | ⭕️ | |
 | Galaxies | | 1 | 4 | 24 | All | | ⭕️ | ⭕️ | |
 | Gardener | | 1 | 7 | 35 | Almost | ❌ | ⭕️ | ⭕️ | |
