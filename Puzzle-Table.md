@@ -140,14 +140,14 @@
 | Pointing | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | PondCamping | Pond camping | 3 | 5 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | PondsAndFlowerbeds | Ponds and Flowerbeds | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
-| PouringWater | Pouring Water | 2 | 3 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
+| PouringWater | Pouring Water | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | PowerGrid | Power Grid | 1 | 14 | 220 | All | | ⭕️ | ⭕️ | |
 | ProductSentinels | Product Sentinels | 1 | 11 | 19 | All | | ❌ | ⭕️ | |
 | Rabbits | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | RippleEffect | Ripple Effect | 1 | 5 | 152 | All | | ⭕️ | ⭕️ | |
 | RobotCrosswords | Robot Crosswords | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
 | RobotFences | Robot Fences | 1 | 13 | 150 | Many | ❌ | ⭕️ | ⭕️ | |
-| Rome | | 2 | 2 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
+| Rome | | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | Rooms | | 1 | 5 | 8 | All | | ❌ | ⭕️ | |
 | RunInALoop | Run in a Loop | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | Sentinels | | 1 | 3 | 54 | All | | ⭕️ | ⭕️ | |
