@@ -133,7 +133,7 @@
 | 2 | 3 | ZenGardens | Zen Gardens |
 | 2 | 3 | TopArrow | Top Arrow |
 | 2 | 3 | RunInALoop | Run in a Loop |
-| 2 | 4 | ADifferentFarmer | A Different Farmer |
+| 2 | 4 | ADifferentFarmer | A different Farmer |
 | 2 | 4 | Snakeomino | Snake-omino |
 | 2 | 4 | MirrorsExtended | Mirrors, extended |
 | 2 | 4 | CastlePatrol | Castle Patrol |
