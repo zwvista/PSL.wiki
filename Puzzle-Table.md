@@ -1,12 +1,12 @@
 | Name | Title | Game Set | Puzzle Set | Total Levels | Solved Levels | Algo rithm | Auto mator | iOS / Android | Vari ant |
 |------|-------|----------|------------|--------------|---------------|-----------|-----------|---------------|-------- |
 | Abc | | 1 | 1 | 57 | All | | ⭕️ | ⭕️ | |
-| AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | Many | ❌ | ⭕️ | | |
+| AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | All | | ⭕️ | | |
 | AbstractPainting | Abstract Painting | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
-| ADifferentFarmer | A Different Farmer | 2 | 4 | 200 | A few | | | | |
+| ADifferentFarmer | A different Farmer | 2 | 4 | 200 | A few | | | | |
 | Archipelago | | 1 | 8 | 40 | All | | ❌ | ⭕️ | |
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ | |
-| AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
+| AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | All | | ⭕️ | ⭕️ | |
 | BalancedTapas | Balanced Tapas | 1 | 10 | 61 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Banquet | | 3 | 2 | 300 | All | | ⭕️ | | |
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ | ⭕️ |
