@@ -93,7 +93,7 @@
 | Lits | | 1 | 12 | 22 | All | | ❌ | ⭕️ | |
 | LoopAndBlocks | Loop and Blocks | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Loopy | | 1 | 5 | 9 | All | | ❌ | ⭕️ | |
-| Magnets | | 1 | 2 | 119 | Many | ❌ | ⭕️ | ⭕️ | |
+| Magnets | | 1 | 2 | 119 | All | | ⭕️ | ⭕️ | |
 | MakeTheDifference | Make the Difference | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | Masyu | | 1 | 3 | 170 | All | | ⭕️ | ⭕️ | |
 | Mathrax | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
@@ -107,7 +107,7 @@
 | MondrianLoop | Mondrian Loop | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
 | MoreOrLess | More Or Less | 1 | 7 | 23 | A few | | | | |
 | Mosaik | | 1 | 4 | 8 | All | | ❌ | ⭕️ | |
-| Neighbours | | 1 | 8 | 123 | Many | ❌ | ⭕️ | ⭕️ | |
+| Neighbours | | 1 | 8 | 123 | All | | ⭕️ | ⭕️ | |
 | NewCarpenterSquare | New Carpenter Square | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | Nooks | | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | |
 | NorthPoleFishing | North Pole Fishing | 1 | 14 | 200 | All | | ⭕️ | ⭕️ | |
@@ -191,7 +191,7 @@
 | TrafficWarden | Traffic Warden | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | |
 | TrafficWardenRevenge | Traffic Warden Revenge | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Trebuchet | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
-| TurnMeUp | Turn me up | 3 | 2 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
+| TurnMeUp | Turn me up | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | TurnTwice | Turn Twice | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
 | Underground | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | UnreliableHints | Unreliable hints | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
