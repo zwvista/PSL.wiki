@@ -3,7 +3,7 @@
 | Abc | | 1 | 1 | 57 | All | | ⭕️ | ⭕️ | |
 | AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | All | | ⭕️ | | |
 | AbstractPainting | Abstract Painting | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
-| ADifferentFarmer | A different Farmer | 2 | 4 | 200 | A few | | | | |
+| ADifferentFarmer | A different Farmer | 2 | 4 | 200 | All | | ⭕️ | | |
 | Archipelago | | 1 | 8 | 40 | All | | ❌ | ⭕️ | |
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ | |
 | AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | All | | ⭕️ | ⭕️ | |
@@ -43,7 +43,7 @@
 | DirectionalPlanks | Directional Planks | 3 | 5 | 170 | Almost | ❌ | ⭕️ | ⭕️ | |
 | DisconnectFour | Disconnect Four | 1 | 11 | 157 | All | | ⭕️ | ⭕️ | |
 | Domino | | 1 | 5 | 7 | All | | ❌ | ⭕️ | |
-| Farmer | | 2 | 2 | 200 | A few | | ⭕️ | | |
+| Farmer | | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | FenceItUp | Fence It Up | 1 | 7 | 12 | All | | ❌ | ⭕️ | |
 | FenceLits | | 1 | 12 | 50 | All | | ⭕️ | ⭕️ | |
 | FenceSentinels | Fence Sentinels | 1 | 12 | 84 | All | | ⭕️ | ⭕️ | ⭕️ |
