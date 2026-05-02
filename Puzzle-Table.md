@@ -115,7 +115,7 @@
 | NumberCrossing | Number Crossing | 1 | 17 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | NumberCrosswords | Number Crosswords | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | NumberLink | | 1 | 3 | 154 | Many | ❌ | ⭕️ | ⭕️ | |
-| NumberPath | Number Path | 1 | 15 | 260 | Almost | ❌ | ⭕️ | ⭕️ | |
+| NumberPath | Number Path | 1 | 15 | 260 | All | | ⭕️ | ⭕️ | |
 | Nurikabe | | 1 | 1 | 47 | All | | ⭕️ | ⭕️ | |
 | OddsAreEven | Odds Are Even | 1 | 7 | 56 | A few | | | | |
 | OneUpOrDown | One Up or Down | 3 | 1 | 300 | A few | | | | |
