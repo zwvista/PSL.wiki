@@ -50,7 +50,7 @@
 | FencingSheep | Fencing Sheep | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | Fields | | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Fillomino | | 1 | 3 | 145 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
-| FingerPointing | Finger Pointing | 3 | 5 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
+| FingerPointing | Finger Pointing | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | |
 | FloorPlan | Floor Plan | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | FlowerBeds | Flower Beds | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | FlowerbedShrubs | Flowerbed Shrubs | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
