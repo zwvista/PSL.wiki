@@ -131,7 +131,7 @@
 | Parks | | 1 | 1 | 41 | All | | ⭕️ | ⭕️ | ⭕️ |
 | PathOnTheHills | Path on the Hills | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | |
-| Picnic | | 3 | 1 | 300 | A few | | | | |
+| Picnic | | 3 | 1 | 300 | All | | ⭕️ | | |
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | Planets | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Planks | | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
