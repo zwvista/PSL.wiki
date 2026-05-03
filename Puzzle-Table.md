@@ -3,7 +3,7 @@
 | Abc | | 1 | 1 | 57 | All | | ⭕️ | ⭕️ | |
 | AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | All | | ⭕️ | | |
 | AbstractPainting | Abstract Painting | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
-| ADifferentFarmer | A different Farmer | 2 | 4 | 200 | All | | ⭕️ | | |
+| ADifferentFarmer | A different Farmer | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
 | Archipelago | | 1 | 8 | 40 | All | | ❌ | ⭕️ | |
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ | |
 | AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | All | | ⭕️ | ⭕️ | |
@@ -133,7 +133,7 @@
 | PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | |
 | Picnic | | 3 | 1 | 300 | A few | | | | |
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
-| Planets | | 2 | 1 | 200 | A few | | | | |
+| Planets | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Planks | | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
 | PleaseComeBack | Please come back | 4 | 1 | 400 | All | | ⭕️ | ⭕️ | |
 | PlugItIn | Plug it in | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
@@ -182,7 +182,7 @@
 | TetrominoPegs | Tetromino Pegs | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | TheCityRises | The City Rises | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | TheGreyLabyrinth | The Grey Labyrinth | 4 | 3 | 400 | All | | ⭕️ | | |
-| TheMagicNumber | The Magic Number | 4 | 3 | 400 | Almost | | ⭕️ | | |
+| TheMagicNumber | The Magic Number | 4 | 3 | 400 | Almost | | ⭕️ | ⭕️ | |
 | TheOddBrick | The Odd Brick | 1 | 14 | 160 | All | | ⭕️ | ⭕️ | |
 | Thermometers | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ | |
 | TierraDelFuego | Tierra Del Fuego | 1 | 11 | 82 | All | | ⭕️ | ⭕️ | |
