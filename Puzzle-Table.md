@@ -156,6 +156,7 @@
 | ShopAndGas | Shop & Gas | 1 | 10 | 36 | All | | ⭕️ | ⭕️ | |
 | Skyscrapers | | 1 | 1 | 30 | All | | ❌ | ⭕️ | |
 | SlantedMaze | Slanted Maze | 1 | 6 | 9 | All | | ❌ | | |
+| SlitherArrowLink | | 4 | 1 | 400 | None | ❌ | ⭕️ | | |
 | SlitherCorner | | 4 | 2 | 400 | Many | ❌ | ⭕️ | ⭕️ | |
 | SlitherLink | | 1 | 3 | 68 | All | | ⭕️ | ⭕️ | |
 | Snail | | 1 | 14 | 100 | All | | ⭕️ | ⭕️ | |
