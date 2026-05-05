@@ -147,6 +147,7 @@
 | 2 | 5 | IslandConnections | Island Connections |
 | 2 | 5 | InsaneTatamis | Insane Tatamis |
 | 2 | 5 | UnreliableHints | Unreliable hints |
+| 2 | 6 | HedgeMaze | Hedge Maze |
 | 2 | 6 | PlugItIn | Plug it in |
 | 2 | 6 | Chocolate |  |
 | 2 | 6 | InbetweenSumscrapers | Inbetween Sumscrapers |
@@ -233,7 +234,7 @@
 | 2 | 3 | 7 | 7 | ✓ | |
 | 2 | 4 | 7 | 7 | ✓ | |
 | 2 | 5 | 7 | 7 | ✓ | |
-| 2 | 6 | 7 | 6 | ❌ | Hedge Maze |
+| 2 | 6 | 7 | 7 | ✓ | |
 | 2 | 7 | 7 | 7 | ✓ | |
 | 2 | 8 | 1 | 1 | ✓ | |
 | 3 | 1 | 7 | 6 | ❌ | Scissors |
