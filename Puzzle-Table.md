@@ -66,7 +66,7 @@
 | Gems | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Guesstris | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | Hedgehog | | 1 | 1 | 36 | A few | | | | |
-| HedgeMaze | Hedge Maze | 2 | 6 | 200 | A few | ❌ | ⭕️ | | |
+| HedgeMaze | Hedge Maze | 2 | 6 | 200 | All | | ⭕️ | | |
 | HeliumAndIron | Helium And Iron | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | HiddenClouds | Hidden Clouds | 2 | 7 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | HiddenPath | Hidden Path | 1 | 3 | 6 | All | | ❌ | ⭕️ | |
