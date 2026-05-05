@@ -194,6 +194,7 @@
 | 4 | 1 | PleaseComeBack | Please come back |
 | 4 | 1 | OnlyBends | Only Bends |
 | 4 | 1 | DigitWorms | Digit Worms |
+| 4 | 1 | SlitherArrowLink |  |
 | 4 | 2 | MondrianLoop | Mondrian Loop |
 | 4 | 2 | TrafficWarden | Traffic Warden |
 | 4 | 2 | FunnyNumbers | Funny Numbers |
@@ -242,7 +243,7 @@
 | 3 | 3 | 7 | 5 | ❌ | Gas NetWorks, Light Years |
 | 3 | 4 | 7 | 5 | ❌ | Guess the Labyrinth, Hexotris |
 | 3 | 5 | 5 | 5 | ✓ | |
-| 4 | 1 | 7 | 4 | ❌ | Alien Mirror Painting, Fruit Market, SlitherArrowLink |
+| 4 | 1 | 7 | 5 | ❌ | Alien Mirror Painting, Fruit Market |
 | 4 | 2 | 7 | 5 | ❌ | Fold-a-Cube, Black and White Chocolate |
 | 4 | 3 | 7 | 7 | ✓ | |
 | 4 | 4 | 4 | 3 | ❌ | Mondrian Domino |
