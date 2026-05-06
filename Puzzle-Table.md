@@ -1,7 +1,7 @@
 | Name | Title | Game Set | Puzzle Set | Total Levels | Solved Levels | Algo rithm | Auto mator | iOS / Android | Vari ant |
 |------|-------|----------|------------|--------------|---------------|-----------|-----------|---------------|-------- |
 | Abc | | 1 | 1 | 57 | All | | ⭕️ | ⭕️ | |
-| AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | All | | ⭕️ | | |
+| AbstractMirrorPainting | Abstract Mirror Painting | 4 | 4 | 400 | All | | ⭕️ | ⭕️ | |
 | AbstractPainting | Abstract Painting | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
 | ADifferentFarmer | A different Farmer | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
 | Archipelago | | 1 | 8 | 40 | All | | ❌ | ⭕️ | |
