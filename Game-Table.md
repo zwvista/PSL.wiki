@@ -182,6 +182,7 @@
 | 3 | 3 | Guesstris |  |
 | 3 | 4 | Unseen |  |
 | 3 | 4 | CrossroadBlocks | Crossroad Blocks |
+| 3 | 4 | GuessTheLabyrinth | Guess the Labyrinth |
 | 3 | 4 | GardenTunnels | Garden Tunnels |
 | 3 | 4 | InbetweenNurikabe | Inbetween Nurikabe |
 | 3 | 4 | MakeTheDifference | Make the Difference |
@@ -241,7 +242,7 @@
 | 3 | 1 | 7 | 6 | ❌ | Scissors |
 | 3 | 2 | 7 | 7 | ✓ | |
 | 3 | 3 | 7 | 5 | ❌ | Gas NetWorks, Light Years |
-| 3 | 4 | 7 | 5 | ❌ | Guess the Labyrinth, Hexotris |
+| 3 | 4 | 7 | 6 | ❌ | Hexotris |
 | 3 | 5 | 5 | 5 | ✓ | |
 | 4 | 1 | 7 | 5 | ❌ | Alien Mirror Painting, Fruit Market |
 | 4 | 2 | 7 | 5 | ❌ | Fold-a-Cube, Black and White Chocolate |
