@@ -65,6 +65,7 @@
 | GardenTunnels | Garden Tunnels | 3 | 4 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | Gems | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Guesstris | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
+| GuessTheLabyrinth | Guess the Labyrinth | 3 | 4 | 300 | None | | | | |
 | Hedgehog | | 1 | 1 | 36 | A few | | | | |
 | HedgeMaze | Hedge Maze | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | HeliumAndIron | Helium And Iron | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
