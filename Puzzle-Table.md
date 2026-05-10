@@ -153,7 +153,7 @@
 | Rooms | | 1 | 5 | 8 | All | | ❌ | ⭕️ | |
 | RunInALoop | Run in a Loop | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | Sentinels | | 1 | 3 | 54 | All | | ⭕️ | ⭕️ | |
-| SheepAndWolves | Sheep & Wolves | 1 | 12 | 100 | All | ❌ | ⭕️ | ⭕️ | |
+| SheepAndWolves | Sheep & Wolves | 1 | 12 | 100 | All | | ⭕️ | ⭕️ | |
 | ShopAndGas | Shop & Gas | 1 | 10 | 36 | All | | ⭕️ | ⭕️ | |
 | Skyscrapers | | 1 | 1 | 30 | All | | ❌ | ⭕️ | |
 | SlantedMaze | Slanted Maze | 1 | 6 | 9 | All | | ❌ | | |
@@ -164,8 +164,8 @@
 | Snake | | 1 | 16 | 275 | All | | ⭕️ | ⭕️ | |
 | SnakeIslands | Snake Islands | 3 | 3 | 300 | Many | ❌ | | | |
 | SnakeMaze | Snake Maze | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
-| Snakeomino | Snake-omino | 2 | 4 | 200 | All | ❌ | ⭕️ | ⭕️ | |
-| Square100 | Square 100 | 1 | 10 | 40 | All | | ❌ | ⭕️ | |
+| Snakeomino | Snake-omino | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
+| Square100 | Square 100 | 1 | 10 | 40 | All | | | ⭕️ | |
 | Stacks | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Steps | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | StraightAndBendLands | Straight and Bend Lands | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
@@ -175,9 +175,9 @@
 | SuspendedGravity | Suspended Gravity | 3 | 1 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | Tapa | | 1 | 9 | 67 | All | | ⭕️ | ⭕️ | ⭕️ |
 | TapaIslands | Tapa Islands | 1 | 9 | 39 | Many | ❌ | ⭕️ | ⭕️ | |
-| TapAlike | Tap-Alike | 1 | 10 | 56 | All | ❌ | ⭕️ | ⭕️ | |
+| TapAlike | Tap-Alike | 1 | 10 | 56 | All | | ⭕️ | ⭕️ | |
 | TapARow | Tap-A-Row | 1 | 10 | 50 | Many | ❌ | ⭕️ | ⭕️ | |
-| TapDifferently | Tap Differently | 1 | 10 | 40 | All | ❌ | ⭕️ | ⭕️ | |
+| TapDifferently | Tap Differently | 1 | 10 | 40 | All | | ⭕️ | ⭕️ | |
 | Tatami | | 1 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | Tatamino | | 1 | 13 | 170 | All | | ⭕️ | ⭕️ | |
 | TennerGrid | Tenner Grid | 1 | 7 | 24 | All | | ⭕️ | ⭕️ | |
