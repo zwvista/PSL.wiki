@@ -19,12 +19,12 @@
 | Branches | | 1 | 2 | 52 | All | | ⭕️ | ⭕️ | |
 | Bridges | | 1 | 7 | 38 | All | | ⭕️ | ⭕️ | |
 | BusySeas | Busy Seas | 1 | 14 | 160 | All | | ⭕️ | ⭕️ | |
-| BWTapa | B&W Tapa | 1 | 9 | 33 | All | ❌ | ⭕️ | ⭕️ | |
+| BWTapa | B&W Tapa | 1 | 9 | 33 | All | | ⭕️ | ⭕️ | |
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Calcudoku | | 1 | 4 | 9 | All | | ❌ | ⭕️ | |
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ❌ | ⭕️ | ⭕️ | |
-| CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ❌ | ⭕️ | |
-| CastleBailey | Castle Bailey | 1 | 13 | 200 | All | ❌ | ⭕️ | ⭕️ | |
+| CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | | ⭕️ | |
+| CastleBailey | Castle Bailey | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
 | CastlePatrol | Castle Patrol | 2 | 4 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | CleaningPath | Cleaning Path | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
@@ -36,7 +36,7 @@
 | CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | CultureTrip | Culture Trip | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
-| DesertDunes | Desert Dunes | 1 | 17 | 200 | Almost | ❌ | ⭕️ | ⭕️ | |
+| DesertDunes | Desert Dunes | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | |
 | DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | | ⭕️ | ⭕️ | ⭕️ |
 | DigitalPath | Digital Path | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | DigitWorms | Digit Worms | 4 | 1 | 400 | All | | ⭕️ | ⭕️ | |
@@ -198,7 +198,7 @@
 | TurnTwice | Turn Twice | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
 | Underground | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | UnreliableHints | Unreliable hints | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
-| Unseen | | 3 | 4 | 300 | All | ❌ | ⭕️ | ⭕️ | |
+| Unseen | | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | Venice | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | WallHints | Wall Hints | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
 | Walls | | 1 | 5 | 111 | All | | ⭕️ | ⭕️ | |
