@@ -35,7 +35,7 @@
 | CrossroadsX | Crossroads X | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
 | CrosstownTraffic | Crosstown Traffic | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | CulturedBranches | Cultured Branches | 3 | 3 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
-| CultureTrip | Culture Trip | 2 | 1 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
+| CultureTrip | Culture Trip | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | DesertDunes | Desert Dunes | 1 | 17 | 200 | All | | ⭕️ | ⭕️ | |
 | DigitalBattleShips | Digital Battle Ships | 1 | 13 | 120 | All | | ⭕️ | ⭕️ | ⭕️ |
 | DigitalPath | Digital Path | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
