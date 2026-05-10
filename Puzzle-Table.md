@@ -73,8 +73,8 @@
 | HiddenPath | Hidden Path | 1 | 3 | 6 | All | | ❌ | ⭕️ | |
 | HiddenStars | Hidden Stars | 1 | 2 | 14 | All | | ❌ | ⭕️ | |
 | Hidoku | | 1 | 4 | 16 | All | | ⭕️ | ⭕️ | |
-| Hitori | | 1 | 2 | 73 | All | ❌ | ⭕️ | ⭕️ | |
-| HolidayIsland | Holiday Island | 1 | 11 | 74 | All | ❌ | ⭕️ | ⭕️ | |
+| Hitori | | 1 | 2 | 73 | All | | ⭕️ | ⭕️ | |
+| HolidayIsland | Holiday Island | 1 | 11 | 74 | All | | ⭕️ | ⭕️ | |
 | InbetweenNurikabe | Inbetween Nurikabe | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | InbetweenSumscrapers | Inbetween Sumscrapers | 2 | 6 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | InsaneTatamis | Insane Tatamis | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
