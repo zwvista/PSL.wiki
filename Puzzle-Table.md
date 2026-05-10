@@ -88,7 +88,7 @@
 | Landscaper | | 1 | 4 | 72 | All | | ⭕️ | ⭕️ | |
 | Landscapes | | 1 | 16 | 300 | All | | ⭕️ | ⭕️ | |
 | LiarLiar | Liar Liar | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
-| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
+| LightBattleShips | Light Battle Ships | 1 | 13 | 185 | All | | ⭕️ | ⭕️ | ⭕️ |
 | LightenUp | Lighten Up | 1 | 2 | 81 | All | | ⭕️ | ⭕️ | |
 | Lighthouses | | 1 | 9 | 36 | All | | ❌ | ⭕️ | |
 | LineSweeper | | 1 | 4 | 47 | All | | ⭕️ | ⭕️ | |
@@ -99,7 +99,7 @@
 | MakeTheDifference | Make the Difference | 3 | 4 | 300 | All | | ⭕️ | ⭕️ | |
 | Masyu | | 1 | 3 | 170 | All | | ⭕️ | ⭕️ | |
 | Mathrax | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
-| MineShips | Mine Ships | 1 | 8 | 230 | Many | ❌ | ⭕️ | ⭕️ | ⭕️ |
+| MineShips | Mine Ships | 1 | 8 | 230 | All | | ⭕️ | ⭕️ | ⭕️ |
 | MineSlither | | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | Minesweeper | | 1 | 6 | 24 | All | | ❌ | ⭕️ | |
 | MiniLits | Mini-Lits | 1 | 14 | 21 | All | | ⭕️ | ⭕️ | |
