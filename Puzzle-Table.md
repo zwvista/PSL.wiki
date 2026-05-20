@@ -23,7 +23,7 @@
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Calcudoku | | 1 | 4 | 9 | All | | ❌ | ⭕️ | |
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ❌ | ⭕️ | ⭕️ | |
-| CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ❌ | ⭕️ | |
+| CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ⭕️ | ⭕️ | |
 | CastleBailey | Castle Bailey | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
 | CastlePatrol | Castle Patrol | 2 | 4 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
@@ -165,7 +165,7 @@
 | SnakeIslands | Snake Islands | 3 | 3 | 300 | Many | ❌ | | | |
 | SnakeMaze | Snake Maze | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Snakeomino | Snake-omino | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
-| Square100 | Square 100 | 1 | 10 | 40 | All | | | ⭕️ | |
+| Square100 | Square 100 | 1 | 10 | 40 | All | | ⭕️ | ⭕️ | |
 | Stacks | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Steps | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | StraightAndBendLands | Straight and Bend Lands | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
