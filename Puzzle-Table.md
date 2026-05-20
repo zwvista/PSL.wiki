@@ -23,7 +23,7 @@
 | Caffelatte | | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
 | Calcudoku | | 1 | 4 | 9 | All | | ❌ | ⭕️ | |
 | CarpentersSquare | Carpenter's Square | 1 | 16 | 220 | Many | ❌ | ⭕️ | ⭕️ | |
-| CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | | ⭕️ | |
+| CarpentersWall | Carpenter's Wall | 1 | 12 | 23 | All | | ❌ | ⭕️ | |
 | CastleBailey | Castle Bailey | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
 | CastlePatrol | Castle Patrol | 2 | 4 | 200 | Many | ❌ | ⭕️ | ⭕️ | |
 | Chocolate | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
