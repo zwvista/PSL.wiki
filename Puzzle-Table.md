@@ -10,7 +10,7 @@
 | BalancedTapas | Balanced Tapas | 1 | 10 | 61 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Banquet | | 3 | 2 | 300 | All | | ⭕️ | | |
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ | ⭕️ |
-| BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | | ⭕️ |
+| BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BootyIsland | Booty Island | 1 | 13 | 24 | All | | ❌ | ⭕️ | |
 | BotanicalPark | Botanical Park | 1 | 12 | 24 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BoxItAgain | Box It Again | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
