@@ -170,7 +170,7 @@
 | Steps | | 2 | 6 | 200 | All | | ⭕️ | ⭕️ | |
 | StraightAndBendLands | Straight and Bend Lands | 4 | 3 | 400 | All | | ⭕️ | ⭕️ | |
 | StraightAndTurn | Straight and Turn | 2 | 7 | 200 | All | | ⭕️ | ⭕️ | |
-| Sukrokuro | | 2 | 4 | 200 | A few | | | | |
+| Sukrokuro | | 2 | 4 | 200 | All | | ⭕️ | ⭕️ | |
 | Sumscrapers | | 1 | 6 | 20 | All | | ❌ | ⭕️ | |
 | SuspendedGravity | Suspended Gravity | 3 | 1 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | Tapa | | 1 | 9 | 67 | All | | ⭕️ | ⭕️ | ⭕️ |
