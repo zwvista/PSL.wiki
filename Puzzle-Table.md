@@ -81,7 +81,7 @@
 | IslandConnections | Island Connections | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | JoinMe | Join Me! | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | ⭕️ |
 | Kakurasu | | 1 | 8 | 27 | All | | ❌ | ⭕️ | |
-| Kakuro | | 1 | 4 | 131 | A few | | | ⭕️ | |
+| Kakuro | | 1 | 4 | 131 | All | | ⭕️ | ⭕️ | |
 | Knightoku | | 1 | 8 | 45 | A few | | | | |
 | Kropki | | 1 | 6 | 22 | A few | | | ⭕️ | |
 | LakesAndMeadows | Lakes and Meadows | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
