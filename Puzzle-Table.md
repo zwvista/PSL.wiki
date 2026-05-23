@@ -8,7 +8,7 @@
 | Arrows | | 1 | 6 | 12 | All | | ❌ | ⭕️ | |
 | AssemblyInstructions | Assembly Instructions | 4 | 4 | 400 | All | | ⭕️ | ⭕️ | |
 | BalancedTapas | Balanced Tapas | 1 | 10 | 61 | All | | ⭕️ | ⭕️ | ⭕️ |
-| Banquet | | 3 | 2 | 300 | All | | ⭕️ | | |
+| Banquet | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BootyIsland | Booty Island | 1 | 13 | 24 | All | | ❌ | ⭕️ | |
@@ -133,7 +133,7 @@
 | Parks | | 1 | 1 | 41 | All | | ⭕️ | ⭕️ | ⭕️ |
 | PathOnTheHills | Path on the Hills | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | PathOnTheMountains | Path on the Mountains | 3 | 5 | 300 | All | | ⭕️ | ⭕️ | |
-| Picnic | | 3 | 1 | 300 | All | | ⭕️ | | |
+| Picnic | | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | Pipemania | | 2 | 5 | 200 | All | | ⭕️ | ⭕️ | |
 | Planets | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Planks | | 1 | 16 | 250 | All | | ⭕️ | ⭕️ | |
