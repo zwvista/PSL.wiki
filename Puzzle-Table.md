@@ -61,7 +61,7 @@
 | FussyWaiter | Fussy Waiter | 1 | 15 | 141 | Many | ❌ | ⭕️ | ⭕️ | |
 | Futoshiki | | 1 | 2 | 190 | All | | ⭕️ | ⭕️ | |
 | Galaxies | | 1 | 4 | 24 | All | | ⭕️ | ⭕️ | |
-| Gardener | | 1 | 7 | 35 | Almost | ❌ | ⭕️ | ⭕️ | |
+| Gardener | | 1 | 7 | 35 | All | | ⭕️ | ⭕️ | |
 | GardenTunnels | Garden Tunnels | 3 | 4 | 300 | Many | ❌ | ⭕️ | ⭕️ | |
 | Gems | | 2 | 1 | 200 | All | | ⭕️ | ⭕️ | |
 | Guesstris | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
