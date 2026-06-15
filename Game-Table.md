@@ -164,6 +164,7 @@
 | 2 | 8 | Warehouse |  |
 | 3 | 1 | Picnic |  |
 | 3 | 1 | SuspendedGravity | Suspended Gravity |
+| 3 | 1 | Scissors |  |
 | 3 | 1 | BentBridges | Bent Bridges |
 | 3 | 1 | FloorPlan | Floor Plan |
 | 3 | 1 | CleaningPath | Cleaning Path |
@@ -239,7 +240,7 @@
 | 2 | 6 | 7 | 7 | ✓ | |
 | 2 | 7 | 7 | 7 | ✓ | |
 | 2 | 8 | 1 | 1 | ✓ | |
-| 3 | 1 | 7 | 6 | ❌ | Scissors |
+| 3 | 1 | 7 | 7 | ✓ | |
 | 3 | 2 | 7 | 7 | ✓ | |
 | 3 | 3 | 7 | 5 | ❌ | Gas NetWorks, Light Years |
 | 3 | 4 | 7 | 6 | ❌ | Hexotris |
