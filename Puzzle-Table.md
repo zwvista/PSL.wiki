@@ -153,7 +153,7 @@
 | Rome | | 2 | 2 | 200 | All | | ⭕️ | ⭕️ | |
 | Rooms | | 1 | 5 | 8 | All | | ❌ | ⭕️ | |
 | RunInALoop | Run in a Loop | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
-| Scissors | | 3 | 1 | 300 | All | | ⭕️ | | |
+| Scissors | | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | |
 | Sentinels | | 1 | 3 | 54 | All | | ⭕️ | ⭕️ | |
 | SheepAndWolves | Sheep & Wolves | 1 | 12 | 100 | All | | ⭕️ | ⭕️ | |
 | ShopAndGas | Shop & Gas | 1 | 10 | 36 | All | | ⭕️ | ⭕️ | |
