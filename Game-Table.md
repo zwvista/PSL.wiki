@@ -52,6 +52,7 @@
 | 1 | 8 | MineShips | Mine Ships |
 | 1 | 8 | BoxItAround | Box It Around |
 | 1 | 8 | Kakurasu |  |
+| 1 | 8 | ProofOfQuilt | Proof of Quilt |
 | 1 | 8 | Archipelago |  |
 | 1 | 9 | Lighthouses |  |
 | 1 | 9 | FourMeNot | Four-Me-Not |
@@ -222,7 +223,7 @@
 | 1 | 5 | 7 | 7 | ✓ | |
 | 1 | 6 | 7 | 7 | ✓ | |
 | 1 | 7 | 7 | 6 | ❌ | Odds Are Even |
-| 1 | 8 | 7 | 6 | ❌ | Proof Of Quilt |
+| 1 | 8 | 7 | 7 | ✓ | |
 | 1 | 9 | 7 | 6 | ❌ | Skydoku |
 | 1 | 10 | 7 | 7 | ✓ | |
 | 1 | 11 | 7 | 7 | ✓ | |
