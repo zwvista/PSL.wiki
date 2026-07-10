@@ -145,7 +145,7 @@
 | PouringWater | Pouring Water | 2 | 3 | 200 | All | | ⭕️ | ⭕️ | |
 | PowerGrid | Power Grid | 1 | 14 | 220 | All | | ⭕️ | ⭕️ | |
 | ProductSentinels | Product Sentinels | 1 | 11 | 19 | All | | ❌ | ⭕️ | |
-| ProofOfQuilt | Proof of Quilt | 1 | 8 | 27 | None | ❌ | ⭕️ | | |
+| ProofOfQuilt | Proof of Quilt | 1 | 8 | 27 | All | | ⭕️ | ⭕️ | |
 | Rabbits | | 3 | 3 | 300 | All | | ⭕️ | ⭕️ | |
 | RippleEffect | Ripple Effect | 1 | 5 | 152 | All | | ⭕️ | ⭕️ | |
 | RobotCrosswords | Robot Crosswords | 1 | 13 | 200 | All | | ⭕️ | ⭕️ | |
