@@ -201,6 +201,7 @@
 | 4 | 2 | MondrianLoop | Mondrian Loop |
 | 4 | 2 | TrafficWarden | Traffic Warden |
 | 4 | 2 | FunnyNumbers | Funny Numbers |
+| 4 | 2 | BlackAndWhiteChocolate | Black and White Chocolate |
 | 4 | 2 | JoinMe | Join Me! |
 | 4 | 2 | SlitherCorner |  |
 | 4 | 3 | TheGreyLabyrinth | The Grey Labyrinth |
@@ -247,6 +248,6 @@
 | 3 | 4 | 7 | 6 | ❌ | Hexotris |
 | 3 | 5 | 5 | 5 | ✓ | |
 | 4 | 1 | 7 | 5 | ❌ | Alien Mirror Painting, Fruit Market |
-| 4 | 2 | 7 | 5 | ❌ | Fold-a-Cube, Black and White Chocolate |
+| 4 | 2 | 7 | 6 | ❌ | Fold-a-Cube |
 | 4 | 3 | 7 | 7 | ✓ | |
 | 4 | 4 | 4 | 3 | ❌ | Mondrian Domino |
