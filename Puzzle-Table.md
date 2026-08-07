@@ -11,7 +11,7 @@
 | Banquet | | 3 | 2 | 300 | All | | ⭕️ | ⭕️ | |
 | BattleShips | Battle Ships | 1 | 1 | 128 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BentBridges | Bent Bridges | 3 | 1 | 300 | All | | ⭕️ | ⭕️ | ⭕️ |
-| BlackAndWhiteChocolate | Black and White Chocolate | 4 | 2 | 400 | None | ❌ | ⭕️ | | |
+| BlackAndWhiteChocolate | Black and White Chocolate | 4 | 2 | 400 | All | | ⭕️ | ⭕️ | |
 | BootyIsland | Booty Island | 1 | 13 | 24 | All | | ❌ | ⭕️ | |
 | BotanicalPark | Botanical Park | 1 | 12 | 24 | All | | ⭕️ | ⭕️ | ⭕️ |
 | BoxItAgain | Box It Again | 1 | 15 | 200 | All | | ⭕️ | ⭕️ | |
